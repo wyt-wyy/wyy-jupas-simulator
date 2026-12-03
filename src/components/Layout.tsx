@@ -1,15 +1,19 @@
 import { useState } from 'react'
-import { NavLink, Outlet } from 'react-router-dom'
+import { NavLink, Outlet, useLocation } from 'react-router-dom'
+import { StepTracker } from './StepTracker'
 
 const links = [
   { to: '/explorer', label: 'Explorer' },
   { to: '/marks', label: 'Predicted Marks' },
   { to: '/shortlist', label: 'Shortlist' },
+  { to: '/guide', label: 'How tiers work' },
   { to: '/teacher', label: 'Teacher Data' },
 ]
 
 export function Layout() {
   const [open, setOpen] = useState(false)
+  const { pathname } = useLocation()
+  const showSteps = pathname !== '/'
 
   return (
     <div className="app-shell">
@@ -36,6 +40,11 @@ export function Layout() {
             ))}
           </nav>
         </div>
+        {showSteps ? (
+          <div className="site-header__steps">
+            <StepTracker />
+          </div>
+        ) : null}
       </header>
       <main>
         <Outlet />
@@ -44,9 +53,9 @@ export function Layout() {
         <div className="footer__inner">
           <strong>TWGHs Mrs. Wu York Yu Memorial College</strong>
           <p style={{ margin: '0.35rem 0 0' }}>
-            Historical admissions scores are reference only. Interviews, banding, and yearly
-            competition affect actual offers. Sample starter data — replace with official figures
-            before counselling.
+            Admissions Median / LQ / UQ come from JUPAS AF PDFs (2023–2025). Interviews, banding,
+            and yearly competition still affect offers. Confirm weightings on official programme
+            pages before counselling.
           </p>
         </div>
       </footer>

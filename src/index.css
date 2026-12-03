@@ -134,6 +134,83 @@ img {
   gap: 1rem;
 }
 
+.site-header__steps {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 1.25rem 0.75rem;
+}
+
+.step-tracker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.step-tracker a {
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  border: 1px solid var(--line);
+  background: white;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+}
+
+.step-tracker a.active,
+.step-tracker a:hover {
+  color: var(--teal-deep);
+  border-color: rgba(13, 110, 102, 0.35);
+  background: rgba(13, 110, 102, 0.08);
+}
+
+.tier-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.tier-chips button {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 6px;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.tier-chips button.active {
+  border-color: var(--teal);
+  color: var(--teal-deep);
+  background: rgba(13, 110, 102, 0.1);
+}
+
+.tier-chips .tier-chip-higher.active {
+  border-color: rgba(31, 122, 77, 0.45);
+  color: var(--ok);
+  background: rgba(31, 122, 77, 0.1);
+}
+
+.tier-chips .tier-chip-moderate.active {
+  border-color: rgba(166, 107, 18, 0.45);
+  color: var(--warn);
+  background: rgba(166, 107, 18, 0.1);
+}
+
+.tier-chips .tier-chip-less.active {
+  border-color: rgba(184, 106, 28, 0.45);
+  color: #8a4f10;
+  background: rgba(184, 106, 28, 0.1);
+}
+
+.tier-chips .tier-chip-cannot.active {
+  border-color: rgba(163, 59, 50, 0.45);
+  color: var(--danger);
+  background: rgba(163, 59, 50, 0.1);
+}
+
 .brand-mark {
   display: flex;
   flex-direction: column;

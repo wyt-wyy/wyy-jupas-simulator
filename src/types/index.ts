@@ -40,11 +40,15 @@ export interface SubjectRequirement {
   label?: string
 }
 
+export type ScoreScaleId = 'standard7' | 'extended85' | 'polyu_reference' | 'custom'
+
 export interface WeightingRule {
   mode: 'best5' | 'best6' | 'custom'
   /** Human-readable scale note, e.g. "5**=7 … 1=1" */
   scaleNote: string
-  /** Optional custom grade→point map; defaults to standard DSE 5**=7 */
+  /** Named counselling scale used when customScale is absent */
+  scoreScale?: ScoreScaleId
+  /** Optional custom grade→point map; defaults from scoreScale */
   customScale?: Partial<Record<GradeLabel, number>>
   /** Subject multipliers keyed by subject name */
   multipliers: Record<string, number>
@@ -108,6 +112,8 @@ export interface ProgrammeEvaluation {
   referenceYear: number | null
   referenceMedian: number | null
   referenceLq: number | null
+  vsMedianPct: number | null
+  vsMedianPts: number | null
 }
 
 export interface ProgrammeDataset {

@@ -2,6 +2,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { Layout } from './components/Layout'
 import { AppProvider } from './context/AppContext'
 import { Explorer } from './pages/Explorer'
+import { Guide } from './pages/Guide'
 import { Landing } from './pages/Landing'
 import { Marks } from './pages/Marks'
 import { ProgrammeDetail } from './pages/ProgrammeDetail'
@@ -19,6 +20,7 @@ export default function App() {
             <Route path="programme/:id" element={<ProgrammeDetail />} />
             <Route path="marks" element={<Marks />} />
             <Route path="shortlist" element={<Shortlist />} />
+            <Route path="guide" element={<Guide />} />
             <Route path="teacher" element={<TeacherData />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>

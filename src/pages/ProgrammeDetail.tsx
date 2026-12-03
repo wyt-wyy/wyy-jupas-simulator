@@ -121,10 +121,11 @@ export function ProgrammeDetail() {
         </div>
 
         <div className="panel" style={{ marginTop: '1rem' }}>
-          <h2>Admissions 2024–2026</h2>
+          <h2>Admissions 2023–2025 (JUPAS AF)</h2>
           <p className="note">
-            Historical scores are reference only. Interviews, banding, and competition affect
-            offers. Missing year metrics show as N/A.
+            Figures extracted from JUPAS Admissions Scores PDFs for local Main Round offers.
+            Interviews, banding, and competition still affect offers. Missing year metrics show as
+            N/A. Do not compare raw scores across universities — scales differ.
           </p>
           <AdmissionsChart admissions={p.admissions} />
           <div className="table-wrap" style={{ marginTop: '1rem' }}>

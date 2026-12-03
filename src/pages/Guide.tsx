@@ -1,0 +1,71 @@
+import { Link } from 'react-router-dom'
+import { TierBadge } from '../components/TierBadge'
+import { TIER_HINTS, TIER_LABELS, type ChanceTier } from '../types'
+
+const order: ChanceTier[] = ['higher', 'moderate', 'less', 'cannot']
+
+export function Guide() {
+  return (
+    <section className="section">
+      <p className="section__label">Guidance</p>
+      <h2>How chance tiers work</h2>
+      <p className="section__lead">
+        Tiers compare your programme-weighted score with the latest available AF median and lower
+        quartile (LQ). They are counselling signals — not offers.
+      </p>
+
+      <div className="panel">
+        <h3>The four tiers</h3>
+        <ul className="check-list">
+          {order.map((t) => (
+            <li key={t}>
+              <TierBadge tier={t} />
+              <span>
+                <strong>{TIER_LABELS[t]}</strong>
+                <br />
+                <span className="muted">{TIER_HINTS[t]}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="panel" style={{ marginTop: '1rem' }}>
+        <h3>How we assign a tier</h3>
+        <ol>
+          <li>Check general / core / specific / elective requirements (including CSD Attained where required).</li>
+          <li>If any requirement fails → <strong>Cannot Enter</strong>.</li>
+          <li>Otherwise compute the programme-weighted score (Best 5/6 + multipliers + scale).</li>
+          <li>
+            Compare to the newest AF year that has a median or LQ:
+            <ul>
+              <li>score ≥ median → Higher Chances</li>
+              <li>LQ ≤ score &lt; median → Moderate Chances</li>
+              <li>score &lt; LQ → Less Chances</li>
+            </ul>
+          </li>
+        </ol>
+        <p className="note">
+          AF score scales differ by university and year (e.g. 5**=7 vs 5**=8.5; PolyU uses its own
+          weighted scale). Do not compare raw medians across institutions.
+        </p>
+      </div>
+
+      <div className="panel" style={{ marginTop: '1rem' }}>
+        <h3>Data years in this build</h3>
+        <p>
+          Integrated from JUPAS Admissions Scores PDFs for <strong>2023, 2024 and 2025</strong>.
+          Missing metrics show as <strong>N/A</strong>. Teachers can still import/export JSON or CSV.
+        </p>
+        <div className="cta-row">
+          <Link className="btn btn-solid" to="/marks">
+            Enter predicted marks
+          </Link>
+          <Link className="btn btn-ghost" to="/explorer">
+            Open explorer
+          </Link>
+        </div>
+      </div>
+    </section>
+  )
+}

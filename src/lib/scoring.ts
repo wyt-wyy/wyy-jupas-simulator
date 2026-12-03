@@ -9,6 +9,11 @@ import type {
 } from '../types'
 import { gradeToPoints, meetsMinGrade } from './grades'
 
+export interface ScoreGap {
+  vsMedianPct: number | null
+  vsMedianPts: number | null
+}
+
 function subjectLookup(profile: StudentProfile): Map<string, string> {
   const map = new Map<string, string>()
   for (const s of profile.subjects) {
@@ -98,7 +103,7 @@ export function computeWeightedScore(
   for (const [subject, grade] of lookup.entries()) {
     if (subject === 'Citizenship and Social Development') continue
     if (!grade || grade === 'Attained' || grade === 'Not Attained') continue
-    const points = gradeToPoints(grade, weighting.customScale)
+    const points = gradeToPoints(grade, weighting.customScale, weighting.scoreScale)
     if (points <= 0 && grade === 'U') continue
     const mult = weighting.multipliers[subject] ?? 1
     const preferred = weighting.preferredSubjects?.includes(subject) ?? false
@@ -215,7 +220,33 @@ export function evaluateProgramme(
   const meetsRequirements = requirementChecks.every((c) => c.ok)
   const weightedScore = computeWeightedScore(programme, profile)
   const stats = latestStats(programme.admissions)
-  const { tier, explanation } = assignTier(meetsRequirements, weightedScore, stats)
+  const polyuScale = programme.weighting.scoreScale === 'polyu_reference'
+  const scaleMismatch =
+    polyuScale &&
+    weightedScore != null &&
+    stats?.median != null &&
+    stats.median > 0 &&
+    weightedScore < stats.median * 0.45
+
+  const { tier, explanation } = scaleMismatch
+    ? {
+        tier: 'moderate' as const,
+        explanation:
+          'Requirements met. PolyU AF publishes an institution-weighted scale that is not directly comparable to the simplified counselling Best 5 in this app — treat the AF table as reference only and confirm official PolyU weightings.',
+      }
+    : assignTier(meetsRequirements, weightedScore, stats)
+
+  let vsMedianPct: number | null = null
+  let vsMedianPts: number | null = null
+  if (
+    !scaleMismatch &&
+    weightedScore != null &&
+    stats?.median != null &&
+    stats.median > 0
+  ) {
+    vsMedianPts = Math.round((weightedScore - stats.median) * 100) / 100
+    vsMedianPct = Math.round(((weightedScore - stats.median) / stats.median) * 1000) / 10
+  }
 
   return {
     programme,
@@ -227,6 +258,8 @@ export function evaluateProgramme(
     referenceYear: stats?.year ?? null,
     referenceMedian: stats?.median ?? null,
     referenceLq: stats?.lq ?? null,
+    vsMedianPct,
+    vsMedianPts,
   }
 }
 

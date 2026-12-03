@@ -63,15 +63,15 @@ export function programmesToCsv(programmes: Programme[]): string {
     'scaleNote',
     'csdRequired',
     'electivesMin',
+    'median_2023',
+    'lq_2023',
+    'uq_2023',
     'median_2024',
     'lq_2024',
     'uq_2024',
     'median_2025',
     'lq_2025',
     'uq_2025',
-    'median_2026',
-    'lq_2026',
-    'uq_2026',
     'programmeUrl',
     'admissionsUrl',
     'jupasUrl',
@@ -188,7 +188,7 @@ export function mergeCsvIntoProgrammes(csv: string, existing: Programme[]): Prog
       if (idx('admissionsUrl') >= 0 && cols[idx('admissionsUrl')])
         current.links.universityAdmissions = cols[idx('admissionsUrl')]
       if (idx('jupasUrl') >= 0 && cols[idx('jupasUrl')]) current.links.jupas = cols[idx('jupasUrl')]
-      current.admissions = admissions([2024, 2025, 2026])
+      current.admissions = admissions([2023, 2024, 2025])
       byCode.set(code, current)
     } else {
       const stub: Programme = {
@@ -217,7 +217,7 @@ export function mergeCsvIntoProgrammes(csv: string, existing: Programme[]): Prog
           scaleNote: cols[idx('scaleNote')] || 'Standard DSE: 5**=7 … 1=1',
           multipliers: {},
         },
-        admissions: admissions([2024, 2025, 2026]),
+        admissions: admissions([2023, 2024, 2025]),
         links: {
           programme: cols[idx('programmeUrl')] || undefined,
           universityAdmissions: cols[idx('admissionsUrl')] || undefined,

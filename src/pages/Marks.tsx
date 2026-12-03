@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useApp } from '../context/AppContext'
-import { ALL_ELECTIVE_OPTIONS, GRADE_OPTIONS } from '../lib/grades'
+import { ALL_ELECTIVE_OPTIONS, GRADE_OPTIONS, unweightedBest5 } from '../lib/grades'
 import type { CsdStatus, GradeLabel, SubjectGrade } from '../types'
 
 export function Marks() {
@@ -14,13 +14,17 @@ export function Marks() {
     return counts
   }, [evaluations])
 
+  const best5 = useMemo(() => unweightedBest5(profile.subjects), [profile.subjects])
+
   const usedElectives = new Set(
     profile.subjects.filter((s) => !s.isCore && !s.isCsd).map((s) => s.subject),
   )
   const addable = ALL_ELECTIVE_OPTIONS.filter((s) => !usedElectives.has(s))
 
   function updateGrade(index: number, grade: string) {
-    const subjects = profile.subjects.map((s, i) => (i === index ? { ...s, grade: grade as SubjectGrade['grade'] } : s))
+    const subjects = profile.subjects.map((s, i) =>
+      i === index ? { ...s, grade: grade as SubjectGrade['grade'] } : s,
+    )
     setProfile({ subjects })
   }
 
@@ -38,17 +42,48 @@ export function Marks() {
     setAddSubject('')
   }
 
+  function applyLevelPreset(level: GradeLabel) {
+    setProfile({
+      subjects: profile.subjects.map((s) =>
+        s.isCsd ? { ...s, grade: 'Attained' } : { ...s, grade: level },
+      ),
+    })
+  }
+
   return (
     <section className="section">
       <p className="section__label">Predicted Marks</p>
       <h2>Your HKDSE profile</h2>
       <p className="section__lead">
-        Grades recalculate every programme instantly and save to this browser via localStorage.
+        Grades recalculate every programme instantly and save in this browser. CSD is required for
+        many programmes but is not counted in Best 5.
       </p>
 
-      <div className="cta-row" style={{ marginBottom: '1.25rem' }}>
+      <div className="panel" style={{ marginBottom: '1rem' }}>
+        <p style={{ margin: 0 }}>
+          Unweighted Best 5 (5**=7, CSD excluded):{' '}
+          <strong style={{ fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: 'var(--teal-deep)' }}>
+            {best5 || '—'}
+          </strong>
+        </p>
+        <p className="muted" style={{ margin: '0.35rem 0 0' }}>
+          Programme detail pages use each programme’s own weighting and score scale when comparing
+          to AF medians.
+        </p>
+      </div>
+
+      <div className="cta-row" style={{ marginBottom: '1rem' }}>
         <button type="button" className="btn btn-solid" onClick={loadSampleProfile}>
           Load sample student profile
+        </button>
+        <button type="button" className="btn btn-ghost" onClick={() => applyLevelPreset('5*')}>
+          All 5*
+        </button>
+        <button type="button" className="btn btn-ghost" onClick={() => applyLevelPreset('5')}>
+          All 5
+        </button>
+        <button type="button" className="btn btn-ghost" onClick={() => applyLevelPreset('4')}>
+          All 4
         </button>
         <button type="button" className="btn btn-ghost" onClick={resetProfile}>
           Reset

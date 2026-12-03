@@ -9,8 +9,8 @@ export function Landing() {
           <p className="hero__brand">WYY School</p>
           <h1 className="hero__headline">JUPAS Programme Selection & Admissions Simulator</h1>
           <p className="hero__support">
-            Match predicted HKDSE grades to programme requirements and 2024–2026 admissions bands —
-            then draft a smarter shortlist.
+            Match predicted HKDSE grades to programme requirements and 2023–2025 JUPAS AF admissions
+            bands — then draft a smarter shortlist.
           </p>
           <div className="cta-row">
             <Link className="btn btn-primary" to="/marks">

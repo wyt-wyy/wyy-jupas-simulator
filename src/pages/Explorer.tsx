@@ -12,14 +12,25 @@ export function Explorer() {
   const [tier, setTier] = useState<'all' | ChanceTier>('all')
 
   const universities = useMemo(
-    () =>
-      Array.from(new Set(evaluations.map((e) => e.programme.universityShort))).sort(),
+    () => Array.from(new Set(evaluations.map((e) => e.programme.universityShort))).sort(),
     [evaluations],
   )
   const disciplines = useMemo(
     () => Array.from(new Set(evaluations.map((e) => e.programme.discipline))).sort(),
     [evaluations],
   )
+
+  const tierCounts = useMemo(() => {
+    const counts: Record<ChanceTier | 'all', number> = {
+      all: evaluations.length,
+      higher: 0,
+      moderate: 0,
+      less: 0,
+      cannot: 0,
+    }
+    for (const e of evaluations) counts[e.tier]++
+    return counts
+  }, [evaluations])
 
   const filtered = useMemo(() => {
     const query = q.trim().toLowerCase()
@@ -49,9 +60,29 @@ export function Explorer() {
       <p className="section__label">Programme Explorer</p>
       <h2>Find programmes that fit your profile</h2>
       <p className="section__lead">
-        Search by JS-code, name, university, or faculty. Filter by chance tier after entering
-        predicted marks.
+        Search by JS-code, name, university, or faculty. Tier chips show live counts from your
+        predicted marks (AF 2023–2025 reference).
       </p>
+
+      <div className="tier-chips" role="group" aria-label="Filter by chance tier">
+        <button
+          type="button"
+          className={tier === 'all' ? 'active' : undefined}
+          onClick={() => setTier('all')}
+        >
+          All · {tierCounts.all}
+        </button>
+        {(Object.keys(TIER_LABELS) as ChanceTier[]).map((t) => (
+          <button
+            key={t}
+            type="button"
+            className={`tier-chip-${t} ${tier === t ? 'active' : ''}`}
+            onClick={() => setTier(t)}
+          >
+            {TIER_LABELS[t]} · {tierCounts[t]}
+          </button>
+        ))}
+      </div>
 
       <div className="toolbar panel">
         <div className="toolbar__row">
@@ -61,7 +92,7 @@ export function Explorer() {
               id="search"
               value={q}
               onChange={(e) => setQ(e.target.value)}
-              placeholder="e.g. JS4001, Engineering, HKUST…"
+              placeholder="e.g. JS5102, Engineering, HKUST…"
             />
           </div>
           <div className="field">
@@ -90,24 +121,9 @@ export function Explorer() {
               ))}
             </select>
           </div>
-          <div className="field">
-            <label htmlFor="tier">Chance tier</label>
-            <select
-              id="tier"
-              value={tier}
-              onChange={(e) => setTier(e.target.value as 'all' | ChanceTier)}
-            >
-              <option value="all">All</option>
-              {(Object.keys(TIER_LABELS) as ChanceTier[]).map((t) => (
-                <option key={t} value={t}>
-                  {TIER_LABELS[t]}
-                </option>
-              ))}
-            </select>
-          </div>
         </div>
         <p className="muted" style={{ margin: 0 }}>
-          Showing {filtered.length} of {evaluations.length} programmes
+          Showing {filtered.length} of {evaluations.length} programmes · AF years 2023–2025
         </p>
       </div>
 
@@ -130,6 +146,11 @@ export function Explorer() {
               <TierBadge tier={e.tier} />
               <span className="score-chip">
                 Score {e.weightedScore == null ? '—' : e.weightedScore}
+                {e.vsMedianPct != null && e.referenceMedian != null
+                  ? ` · ${e.vsMedianPct > 0 ? '+' : ''}${e.vsMedianPct}% vs median ${e.referenceMedian}${
+                      e.referenceYear ? ` (${e.referenceYear})` : ''
+                    }`
+                  : ''}
               </span>
             </div>
           </Link>
