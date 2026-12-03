@@ -7,7 +7,6 @@ import { Landing } from './pages/Landing'
 import { Marks } from './pages/Marks'
 import { ProgrammeDetail } from './pages/ProgrammeDetail'
 import { Shortlist } from './pages/Shortlist'
-import { TeacherData } from './pages/TeacherData'
 
 export default function App() {
   return (
@@ -21,7 +20,7 @@ export default function App() {
             <Route path="marks" element={<Marks />} />
             <Route path="shortlist" element={<Shortlist />} />
             <Route path="guide" element={<Guide />} />
-            <Route path="teacher" element={<TeacherData />} />
+            <Route path="teacher" element={<Navigate to="/" replace />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
         </Routes>

@@ -7,7 +7,6 @@ const links = [
   { to: '/marks', label: 'Predicted Marks' },
   { to: '/shortlist', label: 'Shortlist' },
   { to: '/guide', label: 'How tiers work' },
-  { to: '/teacher', label: 'Teacher Data' },
 ]
 
 export function Layout() {

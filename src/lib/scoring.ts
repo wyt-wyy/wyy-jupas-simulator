@@ -5,6 +5,7 @@ import type {
   RequirementCheck,
   StudentProfile,
   SubjectRequirement,
+  WeightingRule,
   YearStats,
 } from '../types'
 import { gradeToPoints, meetsMinGrade } from './grades'
@@ -92,61 +93,133 @@ export function checkRequirements(
   return checks
 }
 
+type ScoredSubject = {
+  subject: string
+  points: number
+  multiplier: number
+  weighted: number
+}
+
+/**
+ * AF-comparable weighted score.
+ * Supports fixed subject multipliers, category pick-rules (e.g. best Science ×2),
+ * Best 5 / Best 6, and HKUST Best-5 + 6th-subject bonus.
+ */
 export function computeWeightedScore(
   programme: Programme,
   profile: StudentProfile,
 ): number | null {
   const lookup = subjectLookup(profile)
-  const { weighting } = programme
-  const scored: { subject: string; points: number; weighted: number; preferred: boolean }[] = []
+  const weighting = programme.weighting
+  const pool: ScoredSubject[] = []
 
   for (const [subject, grade] of lookup.entries()) {
     if (subject === 'Citizenship and Social Development') continue
     if (!grade || grade === 'Attained' || grade === 'Not Attained') continue
     const points = gradeToPoints(grade, weighting.customScale, weighting.scoreScale)
     if (points <= 0 && grade === 'U') continue
-    const mult = weighting.multipliers[subject] ?? 1
-    const preferred = weighting.preferredSubjects?.includes(subject) ?? false
-    scored.push({ subject, points, weighted: points * mult, preferred })
+    pool.push({ subject, points, multiplier: 1, weighted: points })
   }
 
-  if (scored.length === 0) return null
+  if (pool.length === 0) return null
 
-  const n = weighting.mode === 'best6' ? 6 : weighting.mode === 'best5' ? 5 : scored.length
+  const assigned = assignMultipliers(pool, weighting)
+  assigned.sort((a, b) => b.weighted - a.weighted || b.points - a.points)
 
-  // Prefer preferred subjects, then highest weighted contribution
-  scored.sort((a, b) => {
-    if (a.preferred !== b.preferred) return a.preferred ? -1 : 1
-    return b.weighted - a.weighted
-  })
+  const mode = weighting.mode
+  const takeN =
+    mode === 'best6' ? 6 : mode === 'best5' || mode === 'best5_plus_6th' ? 5 : assigned.length
 
-  // For Best N: take top N by weighted points (after preferring listed subjects into the pool)
-  const pool = [...scored].sort((a, b) => b.weighted - a.weighted)
-  // Ensure preferred subjects are included if present
-  const selected: typeof scored = []
+  // Prefer listed preferredSubjects into the Best-N pool when present
+  const selected: ScoredSubject[] = []
   const used = new Set<string>()
-  for (const s of scored.filter((x) => x.preferred)) {
-    if (selected.length < n) {
-      selected.push(s)
-      used.add(s.subject)
+  for (const pref of weighting.preferredSubjects ?? []) {
+    const hit = assigned.find((s) => s.subject === pref)
+    if (hit && selected.length < takeN) {
+      selected.push(hit)
+      used.add(hit.subject)
     }
   }
-  for (const s of pool) {
+  for (const s of assigned) {
     if (used.has(s.subject)) continue
-    if (selected.length >= n) break
+    if (selected.length >= takeN) break
     selected.push(s)
     used.add(s.subject)
   }
 
-  const total = selected.reduce((sum, s) => sum + s.weighted, 0) + (weighting.fixedBonus ?? 0)
+  let total = selected.reduce((sum, s) => sum + s.weighted, 0)
+
+  if (mode === 'best5_plus_6th') {
+    const bonusW = weighting.sixthBonusWeight ?? 0.5
+    const sixth = assigned.find((s) => !used.has(s.subject))
+    if (sixth && bonusW > 0) {
+      total += sixth.points * bonusW
+    }
+  }
+
+  total += weighting.fixedBonus ?? 0
   return Math.round(total * 100) / 100
 }
 
+function assignMultipliers(pool: ScoredSubject[], weighting: WeightingRule): ScoredSubject[] {
+  const remaining = pool.map((s) => ({ ...s }))
+  const result: ScoredSubject[] = []
+  const used = new Set<string>()
+
+  // 1) Fixed subject multipliers (English×2, Math×2, …)
+  for (const s of remaining) {
+    const mult = weighting.multipliers[s.subject]
+    if (mult != null && mult !== 1) {
+      result.push({ ...s, multiplier: mult, weighted: s.points * mult })
+      used.add(s.subject)
+    }
+  }
+
+  // 2) Category rules — pick top N unused subjects from the category
+  for (const rule of weighting.categoryRules ?? []) {
+    const candidates = remaining
+      .filter((s) => !used.has(s.subject) && rule.subjects.includes(s.subject))
+      .sort((a, b) => b.points - a.points)
+    for (const s of candidates.slice(0, rule.pick)) {
+      result.push({ ...s, multiplier: rule.multiplier, weighted: s.points * rule.multiplier })
+      used.add(s.subject)
+    }
+  }
+
+  // 3) Remaining subjects at default multiplier (usually 1)
+  const def = weighting.defaultMultiplier ?? 1
+  for (const s of remaining) {
+    if (used.has(s.subject)) continue
+    const mult = weighting.multipliers[s.subject] ?? def
+    result.push({ ...s, multiplier: mult, weighted: s.points * mult })
+    used.add(s.subject)
+  }
+
+  return result
+}
+
+/** Preferred AF reference year for chance tiers (multi-year charts stay separate). */
+export const TIER_REFERENCE_YEAR = 2025
+
+/**
+ * Stats used for chance / tier classification only.
+ * Prefer the most recent AF year (2025); if that year has no median/LQ, fall back to the
+ * latest earlier year that does. Never averages across years.
+ */
 export function latestStats(admissions: YearStats[]): YearStats | null {
   const withData = [...admissions]
     .filter((y) => y.median != null || y.lq != null)
     .sort((a, b) => b.year - a.year)
-  return withData[0] ?? null
+  if (!withData.length) return null
+  const preferred = withData.find((y) => y.year === TIER_REFERENCE_YEAR)
+  return preferred ?? withData[0]
+}
+
+function yearFallbackNote(stats: YearStats): string {
+  if (stats.year === TIER_REFERENCE_YEAR) {
+    return `Compared to AF ${stats.year} only (not multi-year average).`
+  }
+  return `AF ${TIER_REFERENCE_YEAR} has no median/LQ for this programme — fell back to latest available year ${stats.year}. Multi-year history on the chart is reference only.`
 }
 
 export function assignTier(
@@ -169,46 +242,47 @@ export function assignTier(
   if (!stats || (stats.median == null && stats.lq == null)) {
     return {
       tier: 'moderate',
-      explanation: `Requirements met. Weighted score ${score}. No comparable admissions median/LQ available — treat as reference only.`,
+      explanation: `Requirements met. Weighted score ${score}. No AF median/LQ available for ${TIER_REFERENCE_YEAR} or earlier years — treat as reference only.`,
     }
   }
 
   const median = stats.median
   const lq = stats.lq
+  const yearNote = yearFallbackNote(stats)
 
   if (median != null && score >= median) {
     return {
       tier: 'higher',
-      explanation: `Weighted score ${score} is at or above the ${stats.year} median (${median}). Historical scores are reference only.`,
+      explanation: `Weighted score ${score} is at or above the AF ${stats.year} median (${median}). ${yearNote}`,
     }
   }
   if (lq != null && median != null && score >= lq && score < median) {
     return {
       tier: 'moderate',
-      explanation: `Weighted score ${score} sits between the ${stats.year} LQ (${lq}) and median (${median}). Competition and interviews still matter.`,
+      explanation: `Weighted score ${score} sits between the AF ${stats.year} LQ (${lq}) and median (${median}). ${yearNote}`,
     }
   }
   if (lq != null && score >= lq && median == null) {
     return {
       tier: 'moderate',
-      explanation: `Weighted score ${score} is at or above the ${stats.year} LQ (${lq}). Median N/A.`,
+      explanation: `Weighted score ${score} is at or above the AF ${stats.year} LQ (${lq}). Median N/A. ${yearNote}`,
     }
   }
   if (lq != null && score < lq) {
     return {
       tier: 'less',
-      explanation: `Weighted score ${score} is below the ${stats.year} LQ (${lq}). Offer chances are tight; banding strategy matters.`,
+      explanation: `Weighted score ${score} is below the AF ${stats.year} LQ (${lq}). ${yearNote}`,
     }
   }
   if (median != null && score < median) {
     return {
       tier: 'less',
-      explanation: `Weighted score ${score} is below the ${stats.year} median (${median}). LQ not published for comparison.`,
+      explanation: `Weighted score ${score} is below the AF ${stats.year} median (${median}). LQ not published. ${yearNote}`,
     }
   }
   return {
     tier: 'moderate',
-    explanation: `Requirements met. Weighted score ${score}. Limited admissions benchmarks available.`,
+    explanation: `Requirements met. Weighted score ${score}. Limited admissions benchmarks. ${yearNote}`,
   }
 }
 

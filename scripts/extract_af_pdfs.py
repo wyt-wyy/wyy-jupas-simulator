@@ -141,46 +141,111 @@ def parse_generic(section: str, lo: float = 8.0, hi: float = 80.0) -> list[dict]
 
 
 def parse_hkust(section: str) -> list[dict]:
-    rows = []
-    # Flatten newlines lightly within each line-based record
-    for m in re.finditer(
-        r"(JS\d{4})\s+([^\n]+?)\s+(\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)",
-        section,
-    ):
-        code, name, _high, median, lq = m.groups()
-        name = clean_name(name)
-        if any(x in name.lower() for x in ["highest", "weighted", "program"]):
-            # still allow real programme names containing Program
-            if "highest" in name.lower() or "weighted" in name.lower():
-                continue
-        rows.append(
-            {
-                "jupasCode": code,
-                "name": name,
-                "median": float(median),
-                "lq": float(lq),
-                "uq": None,
-            }
+    """Parse HKUST Highest / Median / LQ — never treat Highest Attainable as median."""
+    by_code: dict[str, dict] = {}
+
+    def put(code: str, name: str, median: float | None, lq: float | None, highest: float | None = None):
+        if median is None and lq is None:
+            return
+        if highest is not None and median is not None and abs(median - highest) < 1e-6:
+            return
+        if median is not None and median <= 8:
+            return
+        if lq is not None and lq <= 8 and (median is None or median <= 8):
+            return
+        if median is not None and lq is not None and lq > median:
+            median, lq = lq, median
+        row = {
+            "jupasCode": code,
+            "name": clean_name(name) or code,
+            "median": median,
+            "lq": lq,
+            "uq": None,
+        }
+        prev = by_code.get(code)
+        if prev is None:
+            by_code[code] = row
+            return
+
+        def quality(r: dict) -> int:
+            s = 0
+            if r["median"] is not None:
+                s += 2
+            if r["lq"] is not None:
+                s += 2
+            if r["median"] and r["lq"] and r["median"] >= r["lq"]:
+                s += 1
+            if r["name"] and r["name"] != code and not r["name"].startswith("JS"):
+                s += 1
+            return s
+
+        if quality(row) >= quality(prev):
+            by_code[code] = row
+
+    codes = list(re.finditer(r"\b(JS\d{4})\b", section))
+    for i, m in enumerate(codes):
+        code = m.group(1)
+        start = m.end()
+        end = codes[i + 1].start() if i + 1 < len(codes) else min(len(section), start + 500)
+        window = section[start:end]
+        name_m = re.search(
+            r"([A-Za-z][A-Za-z0-9 &/(),.'+\-]{3,90}?)(?=\s+\d{2,}(?:\.\d+)?\s+\d|\s*$|\n)",
+            window.replace("\n", " "),
         )
-    # Multi-line names: JS5200\nEngineering\n75.86 39.78 38.21
-    if len(rows) < 8:
-        for m in re.finditer(
-            r"(JS\d{4})\s*\n\s*([A-Za-z][^\n]{3,80})\s*(?:\n[^\n]{0,80}){0,3}\n\s*(\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)",
-            section,
-        ):
-            code = m.group(1)
-            if any(r["jupasCode"] == code for r in rows):
-                continue
-            rows.append(
-                {
-                    "jupasCode": code,
-                    "name": clean_name(m.group(2)),
-                    "median": float(m.group(4)),
-                    "lq": float(m.group(5)),
-                    "uq": None,
-                }
-            )
-    return rows
+        name = name_m.group(1).strip() if name_m else ""
+
+        floats = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", window)]
+        picked = False
+        for j in range(len(floats) - 2):
+            fa, fb, fc = floats[j], floats[j + 1], floats[j + 2]
+            if 40 <= fa <= 95 and 12 <= fb <= 80 and 12 <= fc <= 80 and fa + 0.01 >= fb >= fc - 0.01:
+                put(code, name, fb, fc, highest=fa)
+                picked = True
+                break
+        if picked:
+            continue
+
+        med = lq = None
+        med_m = re.search(
+            r"MEDIAN\s+((?:[0-9*]+|\-)\s+){3,10}?(\d{2}(?:\.\d+)?)\b",
+            window,
+            re.I,
+        )
+        if med_m:
+            med = float(med_m.group(2))
+        lq_m = re.search(
+            r"LOWER(?:\s*QUARTILE)?\s+((?:[0-9*]+|\-)\s+){3,10}?(\d{2}(?:\.\d+)?)\b",
+            window,
+            re.I,
+        )
+        if lq_m:
+            lq = float(lq_m.group(2))
+
+        if med is None:
+            for line in window.splitlines()[:6]:
+                nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", line)]
+                grades = [x for x in nums if x <= 8.5]
+                weighted = [x for x in nums if x >= 12]
+                if len(grades) >= 4 and weighted:
+                    med = weighted[-1]
+                    break
+        if lq is None:
+            seen = False
+            for line in window.splitlines()[:8]:
+                nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", line)]
+                grades = [x for x in nums if x <= 8.5]
+                weighted = [x for x in nums if x >= 12]
+                if len(grades) >= 4 and weighted:
+                    if not seen:
+                        seen = True
+                        continue
+                    lq = weighted[-1]
+                    break
+
+        if med is not None or lq is not None:
+            put(code, name, med, lq)
+
+    return list(by_code.values())
 
 
 def parse_hku(section: str) -> list[dict]:

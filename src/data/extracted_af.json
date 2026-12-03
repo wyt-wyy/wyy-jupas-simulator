@@ -13,7 +13,7 @@
       2024,
       2025
     ],
-    "programmeCount": 432,
+    "programmeCount": 435,
     "parserStats": {
       "2016": {
         "CityU": 25,
@@ -33,7 +33,7 @@
         "CUHK": 0,
         "EdUHK": 0,
         "PolyU": 0,
-        "HKUST": 0,
+        "HKUST": 17,
         "HKU": 0,
         "HKMU": 27
       },
@@ -44,7 +44,7 @@
         "CUHK": 0,
         "EdUHK": 0,
         "PolyU": 0,
-        "HKUST": 9,
+        "HKUST": 19,
         "HKU": 14,
         "HKMU": 22
       },
@@ -55,7 +55,7 @@
         "CUHK": 62,
         "EdUHK": 0,
         "PolyU": 0,
-        "HKUST": 17,
+        "HKUST": 21,
         "HKU": 18,
         "HKMU": 26
       },
@@ -66,7 +66,7 @@
         "CUHK": 63,
         "EdUHK": 0,
         "PolyU": 0,
-        "HKUST": 19,
+        "HKUST": 22,
         "HKU": 17,
         "HKMU": 33
       },
@@ -77,7 +77,7 @@
         "CUHK": 62,
         "EdUHK": 0,
         "PolyU": 0,
-        "HKUST": 15,
+        "HKUST": 24,
         "HKU": 17,
         "HKMU": 33
       },
@@ -88,7 +88,7 @@
         "CUHK": 72,
         "EdUHK": 0,
         "PolyU": 0,
-        "HKUST": 15,
+        "HKUST": 25,
         "HKU": 18,
         "HKMU": 35
       },
@@ -99,7 +99,7 @@
         "CUHK": 79,
         "EdUHK": 0,
         "PolyU": 28,
-        "HKUST": 16,
+        "HKUST": 25,
         "HKU": 22,
         "HKMU": 25
       },
@@ -110,7 +110,7 @@
         "CUHK": 82,
         "EdUHK": 26,
         "PolyU": 33,
-        "HKUST": 23,
+        "HKUST": 26,
         "HKU": 22,
         "HKMU": 25
       },
@@ -121,7 +121,7 @@
         "CUHK": 85,
         "EdUHK": 26,
         "PolyU": 45,
-        "HKUST": 35,
+        "HKUST": 33,
         "HKU": 22,
         "HKMU": 28
       }
@@ -22866,8 +22866,8 @@
       ]
     },
     {
-      "jupasCode": "JS5101",
-      "name": "International Research Enrichment",
+      "jupasCode": "JS5100",
+      "name": "STUDIES (Best Science) SCORE MEDIAN 4 3 5 4 5 4 4 - 24 LOWER 3 4 5 3 4 3 - 4 23.5 QUARTILE",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -22882,8 +22882,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 24.0,
+          "lq": 23.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -22891,7 +22891,7 @@
         },
         {
           "year": 2018,
-          "median": null,
+          "median": 23.0,
           "lq": null,
           "uq": null,
           "intake": null,
@@ -22938,6 +22938,104 @@
           "year": 2023,
           "median": null,
           "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2024,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2025,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        }
+      ]
+    },
+    {
+      "jupasCode": "JS5101",
+      "name": "subjects Best 2 Sci. subjects/ M1/ M2 + International Research Enrichment Best 1 subject",
+      "universityShort": "HKUST",
+      "university": "The Hong Kong University of Science and Technology",
+      "admissions": [
+        {
+          "year": 2016,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2017,
+          "median": 38.0,
+          "lq": 37.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2018,
+          "median": 38.0,
+          "lq": 36.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2019,
+          "median": 31.0,
+          "lq": 30.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2020,
+          "median": 30.0,
+          "lq": 29.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2021,
+          "median": 36.5,
+          "lq": 35.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2022,
+          "median": 35.0,
+          "lq": 33.5,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2023,
+          "median": 36.5,
+          "lq": 34.63,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -22965,7 +23063,7 @@
     },
     {
       "jupasCode": "JS5102",
-      "name": "Science (Group A)",
+      "name": "Physics/ M1/ M2 level 4 Science (Group A) Eng x 1.5 + Math +",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -23007,8 +23105,8 @@
         },
         {
           "year": 2020,
-          "median": 5.0,
-          "lq": 4.0,
+          "median": 27.5,
+          "lq": 26.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23016,8 +23114,8 @@
         },
         {
           "year": 2021,
-          "median": null,
-          "lq": null,
+          "median": 28.5,
+          "lq": 27.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23025,8 +23123,8 @@
         },
         {
           "year": 2022,
-          "median": null,
-          "lq": null,
+          "median": 29.5,
+          "lq": 28.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23034,8 +23132,8 @@
         },
         {
           "year": 2023,
-          "median": null,
-          "lq": null,
+          "median": 29.0,
+          "lq": 27.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23063,7 +23161,7 @@
     },
     {
       "jupasCode": "JS5103",
-      "name": "Science (Group B)",
+      "name": "ubjects Best Sci./ M1/ M2 with weighting + Science (Group B) Best 2 subjects with weighting",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -23105,8 +23203,8 @@
         },
         {
           "year": 2020,
-          "median": 4.0,
-          "lq": 4.0,
+          "median": 30.0,
+          "lq": 28.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23114,8 +23212,8 @@
         },
         {
           "year": 2021,
-          "median": null,
-          "lq": null,
+          "median": 30.0,
+          "lq": 28.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23123,8 +23221,8 @@
         },
         {
           "year": 2022,
-          "median": null,
-          "lq": null,
+          "median": 30.0,
+          "lq": 27.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23132,8 +23230,8 @@
         },
         {
           "year": 2023,
-          "median": null,
-          "lq": null,
+          "median": 30.0,
+          "lq": 28.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23259,7 +23357,7 @@
     },
     {
       "jupasCode": "JS5181",
-      "name": "Science (Group A) with an Extended",
+      "name": "Physics/ M1/ M2 Level 5 Intelligence School of Engineering Sci. subjects/ ICT Level 5",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -23337,8 +23435,8 @@
         },
         {
           "year": 2024,
-          "median": null,
-          "lq": null,
+          "median": 37.38,
+          "lq": 34.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23346,8 +23444,8 @@
         },
         {
           "year": 2025,
-          "median": null,
-          "lq": null,
+          "median": 37.5,
+          "lq": 36.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23357,7 +23455,7 @@
     },
     {
       "jupasCode": "JS5200",
-      "name": "Science subjects/ICT: level",
+      "name": "STUDIES (Best Science) SCORE MEDIAN 4 4 5 5 4 4 4 5 38.5 LOWER 4 3 5 3 4 4 4 4 36 QUARTILE",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -23372,8 +23470,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 38.5,
+          "lq": 36.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23381,7 +23479,7 @@
         },
         {
           "year": 2018,
-          "median": null,
+          "median": 36.0,
           "lq": null,
           "uq": null,
           "intake": null,
@@ -23390,7 +23488,7 @@
         },
         {
           "year": 2019,
-          "median": null,
+          "median": 35.5,
           "lq": null,
           "uq": null,
           "intake": null,
@@ -23399,7 +23497,7 @@
         },
         {
           "year": 2020,
-          "median": null,
+          "median": 34.5,
           "lq": null,
           "uq": null,
           "intake": null,
@@ -23408,8 +23506,8 @@
         },
         {
           "year": 2021,
-          "median": 72.25,
-          "lq": 38.0,
+          "median": 38.0,
+          "lq": 35.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23417,8 +23515,8 @@
         },
         {
           "year": 2022,
-          "median": 72.25,
-          "lq": 37.0,
+          "median": 37.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23426,8 +23524,8 @@
         },
         {
           "year": 2023,
-          "median": 72.25,
-          "lq": 35.5,
+          "median": 35.5,
+          "lq": 34.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23455,7 +23553,7 @@
     },
     {
       "jupasCode": "JS5211",
-      "name": "Science subjects/ICT/DAT: level",
+      "name": "School of Humanities and Social Science",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -23488,8 +23586,8 @@
         },
         {
           "year": 2019,
-          "median": 5.0,
-          "lq": 3.0,
+          "median": 44.0,
+          "lq": 40.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23497,8 +23595,8 @@
         },
         {
           "year": 2020,
-          "median": 5.0,
-          "lq": 4.0,
+          "median": 39.0,
+          "lq": 37.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23506,8 +23604,8 @@
         },
         {
           "year": 2021,
-          "median": 72.25,
-          "lq": 38.5,
+          "median": 38.5,
+          "lq": 34.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -23515,8 +23613,8 @@
         },
         {
           "year": 2022,
-          "median": 72.25,
-          "lq": 38.88,
+          "median": 38.88,
+          "lq": 36.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24042,6 +24140,104 @@
       ]
     },
     {
+      "jupasCode": "JS5260",
+      "name": "Analytics",
+      "universityShort": "HKUST",
+      "university": "The Hong Kong University of Science and Technology",
+      "admissions": [
+        {
+          "year": 2016,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2017,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2018,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2019,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2020,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2021,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2022,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2023,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2024,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2025,
+          "median": 37.0,
+          "lq": 36.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        }
+      ]
+    },
+    {
       "jupasCode": "JS5270",
       "name": "Department of Mechanical & Aerospace Engineering",
       "universityShort": "HKUST",
@@ -24140,8 +24336,8 @@
       ]
     },
     {
-      "jupasCode": "JS5300",
-      "name": "Business & Management",
+      "jupasCode": "JS5282",
+      "name": "ci. subjects/ ICT level 5 Best 2 subjects with weighting Engineering with an Extended Major",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -24165,8 +24361,8 @@
         },
         {
           "year": 2018,
-          "median": 5.0,
-          "lq": 4.0,
+          "median": null,
+          "lq": null,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24174,8 +24370,8 @@
         },
         {
           "year": 2019,
-          "median": 35.0,
-          "lq": 4.4,
+          "median": null,
+          "lq": null,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24183,8 +24379,8 @@
         },
         {
           "year": 2020,
-          "median": 34.0,
-          "lq": 4.3,
+          "median": null,
+          "lq": null,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24192,8 +24388,8 @@
         },
         {
           "year": 2021,
-          "median": 34.5,
-          "lq": 4.3,
+          "median": 47.0,
+          "lq": 44.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24201,8 +24397,8 @@
         },
         {
           "year": 2022,
-          "median": 34.5,
-          "lq": 4.3,
+          "median": 47.5,
+          "lq": 44.75,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24210,8 +24406,106 @@
         },
         {
           "year": 2023,
-          "median": 34.0,
-          "lq": 4.25,
+          "median": 46.5,
+          "lq": 43.25,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2024,
+          "median": 48.45,
+          "lq": 45.7,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2025,
+          "median": 48.7,
+          "lq": 46.48,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        }
+      ]
+    },
+    {
+      "jupasCode": "JS5300",
+      "name": "NG. LANG. (COMP.) STUDIES SCORE MEDIAN 5 4 5 3 5 4 - - 36 LOWER 4 4 4 5 5 5 4 - 35 QUARTILE",
+      "universityShort": "HKUST",
+      "university": "The Hong Kong University of Science and Technology",
+      "admissions": [
+        {
+          "year": 2016,
+          "median": null,
+          "lq": null,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2017,
+          "median": 36.0,
+          "lq": 35.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2018,
+          "median": 36.0,
+          "lq": 35.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2019,
+          "median": 36.0,
+          "lq": 35.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2020,
+          "median": 35.0,
+          "lq": 34.0,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2021,
+          "median": 35.0,
+          "lq": 34.5,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2022,
+          "median": 35.0,
+          "lq": 34.5,
+          "uq": null,
+          "intake": null,
+          "offers": null,
+          "scaleNote": "HKUST weighted Best 5 (+6th bonus) from JUPAS AF PDF."
+        },
+        {
+          "year": 2023,
+          "median": 35.0,
+          "lq": 34.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24239,7 +24533,7 @@
     },
     {
       "jupasCode": "JS5311",
-      "name": "BBA in Economics",
+      "name": "BBA in Economics Eng x 2 + Math x 2 +",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -24272,8 +24566,8 @@
         },
         {
           "year": 2019,
-          "median": 37.0,
-          "lq": 4.6,
+          "median": 40.0,
+          "lq": 37.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24281,8 +24575,8 @@
         },
         {
           "year": 2020,
-          "median": 35.0,
-          "lq": 4.4,
+          "median": 37.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24290,8 +24584,8 @@
         },
         {
           "year": 2021,
-          "median": 36.0,
-          "lq": 4.5,
+          "median": 38.0,
+          "lq": 36.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24299,8 +24593,8 @@
         },
         {
           "year": 2022,
-          "median": 38.0,
-          "lq": 4.8,
+          "median": 38.3,
+          "lq": 38.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24308,8 +24602,8 @@
         },
         {
           "year": 2023,
-          "median": 36.5,
-          "lq": 4.56,
+          "median": 38.0,
+          "lq": 36.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24352,8 +24646,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 44.5,
+          "lq": 42.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24361,8 +24655,8 @@
         },
         {
           "year": 2018,
-          "median": null,
-          "lq": null,
+          "median": 49.0,
+          "lq": 43.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24370,8 +24664,8 @@
         },
         {
           "year": 2019,
-          "median": 44.0,
-          "lq": 5.2,
+          "median": 45.0,
+          "lq": 44.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24379,8 +24673,8 @@
         },
         {
           "year": 2020,
-          "median": 43.0,
-          "lq": 5.1,
+          "median": 44.0,
+          "lq": 43.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24388,8 +24682,8 @@
         },
         {
           "year": 2021,
-          "median": 48.25,
-          "lq": 5.7,
+          "median": 49.75,
+          "lq": 48.25,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24397,8 +24691,8 @@
         },
         {
           "year": 2022,
-          "median": 48.3,
-          "lq": 5.7,
+          "median": 49.8,
+          "lq": 48.3,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24450,8 +24744,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 53.0,
+          "lq": 49.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24459,7 +24753,7 @@
         },
         {
           "year": 2018,
-          "median": null,
+          "median": 48.0,
           "lq": null,
           "uq": null,
           "intake": null,
@@ -24468,8 +24762,8 @@
         },
         {
           "year": 2019,
-          "median": 50.0,
-          "lq": 6.3,
+          "median": 52.0,
+          "lq": 50.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24477,8 +24771,8 @@
         },
         {
           "year": 2020,
-          "median": 47.0,
-          "lq": 5.9,
+          "median": 49.0,
+          "lq": 47.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24486,8 +24780,8 @@
         },
         {
           "year": 2021,
-          "median": 56.0,
-          "lq": 7.0,
+          "median": 60.5,
+          "lq": 56.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24495,8 +24789,8 @@
         },
         {
           "year": 2022,
-          "median": 56.0,
-          "lq": 7.0,
+          "median": 56.8,
+          "lq": 56.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24504,8 +24798,8 @@
         },
         {
           "year": 2023,
-          "median": 56.0,
-          "lq": 7.0,
+          "median": 59.0,
+          "lq": 56.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24557,8 +24851,8 @@
         },
         {
           "year": 2018,
-          "median": 5.0,
-          "lq": 4.0,
+          "median": 38.0,
+          "lq": 36.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24566,8 +24860,8 @@
         },
         {
           "year": 2019,
-          "median": 37.0,
-          "lq": 4.6,
+          "median": 38.0,
+          "lq": 37.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24575,8 +24869,8 @@
         },
         {
           "year": 2020,
-          "median": 36.0,
-          "lq": 4.5,
+          "median": 39.0,
+          "lq": 36.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24584,8 +24878,8 @@
         },
         {
           "year": 2021,
-          "median": 38.0,
-          "lq": 4.8,
+          "median": 39.5,
+          "lq": 38.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24593,8 +24887,8 @@
         },
         {
           "year": 2022,
-          "median": 38.0,
-          "lq": 4.8,
+          "median": 39.5,
+          "lq": 38.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24602,8 +24896,8 @@
         },
         {
           "year": 2023,
-          "median": 37.0,
-          "lq": 4.63,
+          "median": 38.5,
+          "lq": 37.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24631,7 +24925,7 @@
     },
     {
       "jupasCode": "JS5315",
-      "name": "BBA in Management",
+      "name": "BBA in Management Eng x 2 + Math x 2 + 6 subjects Best 4 subjects",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -24655,8 +24949,8 @@
         },
         {
           "year": 2018,
-          "median": null,
-          "lq": null,
+          "median": 37.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24665,7 +24959,7 @@
         {
           "year": 2019,
           "median": 36.0,
-          "lq": 4.5,
+          "lq": 36.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24673,8 +24967,8 @@
         },
         {
           "year": 2020,
-          "median": 35.0,
-          "lq": 4.4,
+          "median": 37.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24682,8 +24976,8 @@
         },
         {
           "year": 2021,
-          "median": 35.0,
-          "lq": 4.4,
+          "median": 37.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24691,8 +24985,8 @@
         },
         {
           "year": 2022,
-          "median": 35.0,
-          "lq": 4.4,
+          "median": 37.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24701,7 +24995,7 @@
         {
           "year": 2023,
           "median": 35.5,
-          "lq": 4.44,
+          "lq": 35.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24729,7 +25023,7 @@
     },
     {
       "jupasCode": "JS5316",
-      "name": "BBA in Marketing",
+      "name": "JUPAS Admissions Scores Page 2 of 3",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -24744,8 +25038,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 38.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24753,7 +25047,7 @@
         },
         {
           "year": 2018,
-          "median": null,
+          "median": 36.0,
           "lq": null,
           "uq": null,
           "intake": null,
@@ -24762,8 +25056,8 @@
         },
         {
           "year": 2019,
-          "median": 36.0,
-          "lq": 4.5,
+          "median": 37.0,
+          "lq": 36.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24771,8 +25065,8 @@
         },
         {
           "year": 2020,
-          "median": 35.0,
-          "lq": 4.4,
+          "median": 36.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24780,8 +25074,8 @@
         },
         {
           "year": 2021,
-          "median": 34.0,
-          "lq": 4.3,
+          "median": 38.0,
+          "lq": 34.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24789,8 +25083,8 @@
         },
         {
           "year": 2022,
-          "median": 34.4,
-          "lq": 4.3,
+          "median": 35.0,
+          "lq": 34.4,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24798,8 +25092,8 @@
         },
         {
           "year": 2023,
-          "median": 36.13,
-          "lq": 4.38,
+          "median": 38.0,
+          "lq": 36.13,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24860,8 +25154,8 @@
         },
         {
           "year": 2019,
-          "median": 35.0,
-          "lq": 4.4,
+          "median": 36.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24925,7 +25219,7 @@
     },
     {
       "jupasCode": "JS5318",
-      "name": "BBA in Professional Accounting",
+      "name": "issions Scores Page 2 of 2 Because of the small intake to the program, admission figures of",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -24940,8 +25234,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 38.0,
+          "lq": 37.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24949,8 +25243,8 @@
         },
         {
           "year": 2018,
-          "median": 5.0,
-          "lq": 4.0,
+          "median": 38.0,
+          "lq": 37.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24959,7 +25253,7 @@
         {
           "year": 2019,
           "median": 37.0,
-          "lq": 4.6,
+          "lq": 37.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24967,8 +25261,8 @@
         },
         {
           "year": 2020,
-          "median": 36.0,
-          "lq": 4.5,
+          "median": 37.0,
+          "lq": 36.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24976,8 +25270,8 @@
         },
         {
           "year": 2021,
-          "median": 38.0,
-          "lq": 4.8,
+          "median": 39.5,
+          "lq": 38.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24985,8 +25279,8 @@
         },
         {
           "year": 2022,
-          "median": 36.5,
-          "lq": 4.6,
+          "median": 38.3,
+          "lq": 36.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -24994,8 +25288,8 @@
         },
         {
           "year": 2023,
-          "median": 36.5,
-          "lq": 4.56,
+          "median": 37.0,
+          "lq": 36.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25023,7 +25317,7 @@
     },
     {
       "jupasCode": "JS5331",
-      "name": "BSc in Economics and Finance",
+      "name": "onomics and Finance Better of Best 4 subject or 6 subjects Best of M1/ M2/ Econ/ Chem/ Phys",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -25038,8 +25332,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 45.0,
+          "lq": 43.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25047,8 +25341,8 @@
         },
         {
           "year": 2018,
-          "median": null,
-          "lq": null,
+          "median": 52.5,
+          "lq": 45.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25056,8 +25350,8 @@
         },
         {
           "year": 2019,
-          "median": 47.5,
-          "lq": 5.6,
+          "median": 48.5,
+          "lq": 47.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25065,8 +25359,8 @@
         },
         {
           "year": 2020,
-          "median": 45.0,
-          "lq": 5.3,
+          "median": 46.0,
+          "lq": 45.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25074,8 +25368,8 @@
         },
         {
           "year": 2021,
-          "median": 52.0,
-          "lq": 6.1,
+          "median": 52.75,
+          "lq": 52.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25083,8 +25377,8 @@
         },
         {
           "year": 2022,
-          "median": 51.1,
-          "lq": 6.0,
+          "median": 53.5,
+          "lq": 51.1,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25092,8 +25386,8 @@
         },
         {
           "year": 2023,
-          "median": 51.25,
-          "lq": 6.03,
+          "median": 52.75,
+          "lq": 51.25,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25121,7 +25415,7 @@
     },
     {
       "jupasCode": "JS5332",
-      "name": "BSc in Quantitative Finance",
+      "name": "with weighting + Best 3 other subjects BSc in Quantitative Finance Joint Programs",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -25136,8 +25430,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 52.5,
+          "lq": 50.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25145,8 +25439,8 @@
         },
         {
           "year": 2018,
-          "median": 4.0,
-          "lq": 3.0,
+          "median": 51.0,
+          "lq": 32.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25154,8 +25448,8 @@
         },
         {
           "year": 2019,
-          "median": 51.5,
-          "lq": 6.1,
+          "median": 53.5,
+          "lq": 51.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25163,8 +25457,8 @@
         },
         {
           "year": 2020,
-          "median": 51.0,
-          "lq": 6.0,
+          "median": 52.0,
+          "lq": 51.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25172,8 +25466,8 @@
         },
         {
           "year": 2021,
-          "median": 60.25,
-          "lq": 7.1,
+          "median": 63.25,
+          "lq": 60.25,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25181,8 +25475,8 @@
         },
         {
           "year": 2022,
-          "median": 63.3,
-          "lq": 7.4,
+          "median": 64.4,
+          "lq": 63.3,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25190,8 +25484,8 @@
         },
         {
           "year": 2023,
-          "median": 60.25,
-          "lq": 7.09,
+          "median": 62.5,
+          "lq": 60.25,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25219,7 +25513,7 @@
     },
     {
       "jupasCode": "JS5411",
-      "name": "BSc in Global China Studies",
+      "name": "BSc in Global China 52.5 Studies 4 5 4 4 4 4 4 - 31.5",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -25234,8 +25528,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 33.0,
+          "lq": 32.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25243,8 +25537,8 @@
         },
         {
           "year": 2018,
-          "median": null,
-          "lq": null,
+          "median": 35.5,
+          "lq": 31.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25252,8 +25546,8 @@
         },
         {
           "year": 2019,
-          "median": 4.0,
-          "lq": 4.0,
+          "median": 32.0,
+          "lq": 31.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25261,8 +25555,8 @@
         },
         {
           "year": 2020,
-          "median": 4.0,
-          "lq": 5.0,
+          "median": 31.0,
+          "lq": 30.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25270,8 +25564,8 @@
         },
         {
           "year": 2021,
-          "median": null,
-          "lq": null,
+          "median": 30.0,
+          "lq": 28.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25279,8 +25573,8 @@
         },
         {
           "year": 2022,
-          "median": null,
-          "lq": null,
+          "median": 29.75,
+          "lq": 29.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25317,7 +25611,7 @@
     },
     {
       "jupasCode": "JS5412",
-      "name": "BSc in Quantitative Social Analysis",
+      "name": "NG. LANG. (COMP.) STUDIES SCORE MEDIAN 4 3 4 4 4 4 - - 31 LOWER 5 3 4 3 3 3 - - 30 QUARTILE",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -25332,8 +25626,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 31.0,
+          "lq": 30.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25341,8 +25635,8 @@
         },
         {
           "year": 2018,
-          "median": 4.0,
-          "lq": 5.0,
+          "median": 43.0,
+          "lq": 34.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25350,8 +25644,8 @@
         },
         {
           "year": 2019,
-          "median": 4.0,
-          "lq": 5.0,
+          "median": 37.0,
+          "lq": 35.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25359,8 +25653,8 @@
         },
         {
           "year": 2020,
-          "median": 5.0,
-          "lq": 3.0,
+          "median": 35.0,
+          "lq": 34.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25368,8 +25662,8 @@
         },
         {
           "year": 2021,
-          "median": null,
-          "lq": null,
+          "median": 34.0,
+          "lq": 32.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25377,8 +25671,8 @@
         },
         {
           "year": 2022,
-          "median": null,
-          "lq": null,
+          "median": 33.0,
+          "lq": 32.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25415,7 +25709,7 @@
     },
     {
       "jupasCode": "JS5711",
-      "name": "BSc in Innovation, Design and Technology",
+      "name": "Eng x 2 + Math x 2 + Sci. subjects/ ICT/ DAT level 5 BSc in Integrative Systems and",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -25484,8 +25778,8 @@
         },
         {
           "year": 2023,
-          "median": null,
-          "lq": null,
+          "median": 40.75,
+          "lq": 37.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25513,7 +25807,7 @@
     },
     {
       "jupasCode": "JS5811",
-      "name": "BSc in Biotechnology and Business",
+      "name": "l 5 6 subjects Bio/ Chem with weighting + BSc in Biotechnology and Business Best 3 subjects",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -25528,8 +25822,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 44.0,
+          "lq": 42.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25537,8 +25831,8 @@
         },
         {
           "year": 2018,
-          "median": 4.0,
-          "lq": 4.0,
+          "median": 41.5,
+          "lq": null,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25546,8 +25840,8 @@
         },
         {
           "year": 2019,
-          "median": 5.0,
-          "lq": 4.0,
+          "median": 43.5,
+          "lq": 42.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25555,8 +25849,8 @@
         },
         {
           "year": 2020,
-          "median": 5.0,
-          "lq": 5.0,
+          "median": 42.5,
+          "lq": 41.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25564,8 +25858,8 @@
         },
         {
           "year": 2021,
-          "median": null,
-          "lq": null,
+          "median": 48.0,
+          "lq": 46.75,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25573,8 +25867,8 @@
         },
         {
           "year": 2022,
-          "median": null,
-          "lq": null,
+          "median": 45.25,
+          "lq": 42.25,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25582,8 +25876,8 @@
         },
         {
           "year": 2023,
-          "median": null,
-          "lq": null,
+          "median": 42.25,
+          "lq": 40.63,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25611,7 +25905,7 @@
     },
     {
       "jupasCode": "JS5812",
-      "name": "BSc in Environmental Management and Technology",
+      "name": "English/ Mathematics/ Eng x 2 + Math x 2 + BSc in Environmental Management",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -25626,8 +25920,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 39.0,
+          "lq": 38.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25635,8 +25929,8 @@
         },
         {
           "year": 2018,
-          "median": 4.0,
-          "lq": 5.0,
+          "median": 40.0,
+          "lq": 37.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25644,8 +25938,8 @@
         },
         {
           "year": 2019,
-          "median": 5.0,
-          "lq": 4.0,
+          "median": 41.0,
+          "lq": 38.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25653,8 +25947,8 @@
         },
         {
           "year": 2020,
-          "median": 4.0,
-          "lq": 5.0,
+          "median": 36.0,
+          "lq": 35.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25662,8 +25956,8 @@
         },
         {
           "year": 2021,
-          "median": null,
-          "lq": null,
+          "median": 44.0,
+          "lq": 39.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25671,8 +25965,8 @@
         },
         {
           "year": 2022,
-          "median": null,
-          "lq": null,
+          "median": 39.5,
+          "lq": 33.25,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25680,8 +25974,8 @@
         },
         {
           "year": 2023,
-          "median": null,
-          "lq": null,
+          "median": 32.25,
+          "lq": 30.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25709,7 +26003,7 @@
     },
     {
       "jupasCode": "JS5813",
-      "name": "Sci. subjects/ Economics/ Eng x 2 + Math x 2 +",
+      "name": "Science subjects/Economics level 4 BSc in Mathematics and Economics",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -25724,8 +26018,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 47.5,
+          "lq": 46.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25733,8 +26027,8 @@
         },
         {
           "year": 2018,
-          "median": 4.0,
-          "lq": 5.0,
+          "median": 47.0,
+          "lq": null,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25742,8 +26036,8 @@
         },
         {
           "year": 2019,
-          "median": null,
-          "lq": null,
+          "median": 46.0,
+          "lq": 43.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25751,8 +26045,8 @@
         },
         {
           "year": 2020,
-          "median": 5.0,
-          "lq": 5.0,
+          "median": 45.0,
+          "lq": 44.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25760,8 +26054,8 @@
         },
         {
           "year": 2021,
-          "median": null,
-          "lq": null,
+          "median": 52.5,
+          "lq": 49.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25769,8 +26063,8 @@
         },
         {
           "year": 2022,
-          "median": null,
-          "lq": null,
+          "median": 47.5,
+          "lq": 40.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25822,8 +26116,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 44.0,
+          "lq": 43.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25831,8 +26125,8 @@
         },
         {
           "year": 2018,
-          "median": null,
-          "lq": null,
+          "median": 44.0,
+          "lq": 42.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25876,8 +26170,8 @@
         },
         {
           "year": 2023,
-          "median": null,
-          "lq": null,
+          "median": 48.5,
+          "lq": 46.75,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -25905,7 +26199,7 @@
     },
     {
       "jupasCode": "JS5822",
-      "name": "BSc in Sustainable and Green Finance",
+      "name": "Because of the small intake to the program, admissions scores of",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -25965,8 +26259,8 @@
         },
         {
           "year": 2022,
-          "median": 43.0,
-          "lq": 5.1,
+          "median": 45.0,
+          "lq": 43.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -26003,7 +26297,7 @@
     },
     {
       "jupasCode": "JS5901",
-      "name": "BEng/BSc & BBA",
+      "name": "TAINABLE MEDIAN LOWER QUARTILE PER-SUBJECT- AVERAGE SCORE School of Business and Management",
       "universityShort": "HKUST",
       "university": "The Hong Kong University of Science and Technology",
       "admissions": [
@@ -26018,8 +26312,8 @@
         },
         {
           "year": 2017,
-          "median": null,
-          "lq": null,
+          "median": 56.5,
+          "lq": 52.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -26027,8 +26321,8 @@
         },
         {
           "year": 2018,
-          "median": 5.0,
-          "lq": 5.0,
+          "median": 57.5,
+          "lq": 56.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -26036,8 +26330,8 @@
         },
         {
           "year": 2019,
-          "median": null,
-          "lq": null,
+          "median": 57.5,
+          "lq": 55.0,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -26045,8 +26339,8 @@
         },
         {
           "year": 2020,
-          "median": null,
-          "lq": null,
+          "median": 57.0,
+          "lq": 54.5,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -26063,8 +26357,8 @@
         },
         {
           "year": 2022,
-          "median": null,
-          "lq": null,
+          "median": 67.25,
+          "lq": 62.75,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -26072,8 +26366,8 @@
         },
         {
           "year": 2023,
-          "median": null,
-          "lq": null,
+          "median": 65.75,
+          "lq": 64.25,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -26081,8 +26375,8 @@
         },
         {
           "year": 2024,
-          "median": null,
-          "lq": null,
+          "median": 61.66,
+          "lq": 58.55,
           "uq": null,
           "intake": null,
           "offers": null,
@@ -26090,8 +26384,8 @@
         },
         {
           "year": 2025,
-          "median": null,
-          "lq": null,
+          "median": 62.48,
+          "lq": 60.23,
           "uq": null,
           "intake": null,
           "offers": null,

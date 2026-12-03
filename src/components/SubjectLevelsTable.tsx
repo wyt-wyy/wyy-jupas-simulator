@@ -1,4 +1,4 @@
-import { AF_YEAR_LABEL } from '../lib/afYears'
+import { AF_YEARS, AF_YEAR_LABEL } from '../lib/afYears'
 import type { SubjectLevelStat, YearStats } from '../types'
 
 function cell(v: string | null | undefined): string {
@@ -6,7 +6,10 @@ function cell(v: string | null | undefined): string {
 }
 
 export function SubjectLevelsPanel({ admissions }: { admissions: YearStats[] }) {
-  const years = [...admissions].sort((a, b) => a.year - b.year)
+  const byYear = new Map(admissions.map((a) => [a.year, a]))
+  const years = AF_YEARS.map(
+    (year) => byYear.get(year) ?? { year, median: null, lq: null, uq: null, intake: null, offers: null, subjectLevels: [] },
+  )
   const withDetail = years.filter((y) => (y.subjectLevels?.length ?? 0) > 0)
   const without = years.filter((y) => !(y.subjectLevels?.length ?? 0))
 

@@ -2,7 +2,7 @@
 
 Client-side web app for **TWGHs Mrs. Wu York Yu Memorial College** students and teachers.
 
-Students enter predicted HKDSE grades, explore JUPAS programmes, compare weighted scores to **2016–2025 JUPAS AF** admissions bands (median / LQ / UQ), and draft a shortlist. Teachers update programme records via JSON or CSV.
+Students enter predicted HKDSE grades, explore JUPAS programmes, compare weighted scores to **2016–2025 JUPAS AF** admissions bands (median / LQ / UQ), and draft a shortlist. Chance tiers use **AF 2025 only** (falling back to the latest year with stats). Teachers maintain programme records via repo JSON/CSV — not a student-facing Teacher Data page.
 
 > **Disclaimer:** Admissions figures are extracted from official JUPAS Admissions Scores PDFs (AF 2016–2025) for school counselling. Official JUPAS / institution websites prevail. Historical scores are reference only — interviews, banding, and competition affect offers. Requirements and weightings in the dataset are editable counselling defaults unless teachers replace them.
 
@@ -27,17 +27,18 @@ npm run preview
 - Detail pages: requirements fail flags, weighting, 2016–2025 chart/table + subject levels, official links
 - Predicted marks: sample profile, level presets (all 5*/5/4), live Best 5, localStorage
 - Shortlist / draft banding helper
-- Teacher import/export JSON (full) and CSV (stats)
-- In-app **How tiers work** guide
+- In-app **How tiers work** guide (tiers = latest AF year / prefer 2025)
+- Dataset maintainability via repo scripts + JSON/CSV (no student Teacher Data UI)
 
 ## Data
 
 | What | Where |
 |------|--------|
-| Programme dataset | `src/data/programmes.json` (~360 programmes from AF PDFs) |
+| Programme dataset | `src/data/programmes.json` (~435 programmes from AF PDFs) |
+| Programme intros cache | `src/data/programme_intros.json` (JUPAS pages + templates) |
 | Raw extract helper | `src/data/extracted_af.json`, `scripts/extract_af_pdfs.py` |
-| Scoring / tiers | `src/lib/scoring.ts` |
-| Browser import override | `localStorage` → `wyy-jupas-programmes-override` |
+| Scoring / tiers | `src/lib/scoring.ts` (tier vs latest AF year only) |
+| Import/export helpers | `src/lib/importExport.ts` (repo/docs workflow) |
 
 
 ### Per-subject AF grade levels

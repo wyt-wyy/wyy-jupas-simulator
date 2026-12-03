@@ -3,7 +3,7 @@ import { AdmissionsChart } from '../components/AdmissionsChart'
 import { SubjectLevelsPanel } from '../components/SubjectLevelsTable'
 import { TierBadge } from '../components/TierBadge'
 import { useApp } from '../context/AppContext'
-import { AF_YEAR_LABEL } from '../lib/afYears'
+import { AF_YEARS, AF_YEAR_LABEL } from '../lib/afYears'
 
 function na(v: number | null | undefined): string {
   return v == null ? 'N/A' : String(v)
@@ -77,14 +77,16 @@ export function ProgrammeDetail() {
               {weightedScore == null ? '—' : weightedScore}
             </p>
             <p className="muted">
-              Mode: {p.weighting.mode.toUpperCase()} · {p.weighting.scaleNote}
+              Mode: {p.weighting.mode.replace(/_/g, ' ').toUpperCase()} · scale{' '}
+              {p.weighting.scoreScale ?? 'standard7'} · {p.weighting.scaleNote}
             </p>
-            {Object.keys(p.weighting.multipliers).length ? (
+            {p.weighting.formulaNote ? <p>{p.weighting.formulaNote}</p> : null}
+            {Object.keys(p.weighting.multipliers).length || p.weighting.categoryRules?.length ? (
               <div className="table-wrap">
                 <table className="data">
                   <thead>
                     <tr>
-                      <th>Subject</th>
+                      <th>Subject / category</th>
                       <th>Multiplier</th>
                     </tr>
                   </thead>
@@ -95,13 +97,30 @@ export function ProgrammeDetail() {
                         <td>×{mult}</td>
                       </tr>
                     ))}
+                    {(p.weighting.categoryRules ?? []).map((rule) => (
+                      <tr key={rule.id}>
+                        <td>
+                          Best {rule.pick} of {rule.subjects.slice(0, 4).join(', ')}
+                          {rule.subjects.length > 4 ? '…' : ''}
+                        </td>
+                        <td>×{rule.multiplier}</td>
+                      </tr>
+                    ))}
+                    {p.weighting.mode === 'best5_plus_6th' ? (
+                      <tr>
+                        <td>6th subject bonus</td>
+                        <td>×{p.weighting.sixthBonusWeight ?? 0.5}</td>
+                      </tr>
+                    ) : null}
                   </tbody>
                 </table>
               </div>
             ) : (
               <p className="muted">Equal weight across selected Best subjects.</p>
             )}
-            {p.weighting.bonusNote ? <p className="muted">{p.weighting.bonusNote}</p> : null}
+            {p.weighting.bonusNote && p.weighting.bonusNote !== p.weighting.formulaNote ? (
+              <p className="muted">{p.weighting.bonusNote}</p>
+            ) : null}
           </div>
         </div>
 
@@ -143,18 +162,19 @@ export function ProgrammeDetail() {
                 </tr>
               </thead>
               <tbody>
-                {[...p.admissions]
-                  .sort((a, b) => a.year - b.year)
-                  .map((y) => (
-                    <tr key={y.year}>
-                      <td>{y.year}</td>
-                      <td>{na(y.median)}</td>
-                      <td>{na(y.lq)}</td>
-                      <td>{na(y.uq)}</td>
-                      <td>{na(y.intake)}</td>
-                      <td>{na(y.offers)}</td>
+                {AF_YEARS.map((year) => {
+                  const y = p.admissions.find((a) => a.year === year)
+                  return (
+                    <tr key={year}>
+                      <td>{year}</td>
+                      <td>{na(y?.median)}</td>
+                      <td>{na(y?.lq)}</td>
+                      <td>{na(y?.uq)}</td>
+                      <td>{na(y?.intake)}</td>
+                      <td>{na(y?.offers)}</td>
                     </tr>
-                  ))}
+                  )
+                })}
               </tbody>
             </table>
           </div>

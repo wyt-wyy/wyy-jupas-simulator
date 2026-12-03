@@ -42,8 +42,16 @@ export interface SubjectRequirement {
 
 export type ScoreScaleId = 'standard7' | 'extended85' | 'polyu_reference' | 'custom'
 
+/** Pick top N subjects from a category and apply a shared multiplier (HKUST-style). */
+export interface CategoryWeightRule {
+  id: string
+  subjects: string[]
+  multiplier: number
+  pick: number
+}
+
 export interface WeightingRule {
-  mode: 'best5' | 'best6' | 'custom'
+  mode: 'best5' | 'best6' | 'best5_plus_6th' | 'custom'
   /** Human-readable scale note, e.g. "5**=7 … 1=1" */
   scaleNote: string
   /** Named counselling scale used when customScale is absent */
@@ -54,6 +62,14 @@ export interface WeightingRule {
   multipliers: Record<string, number>
   /** Prefer these subjects when selecting Best N */
   preferredSubjects?: string[]
+  /** Category pick-rules applied after fixed subject multipliers */
+  categoryRules?: CategoryWeightRule[]
+  /** Multiplier for subjects not covered by multipliers / categoryRules */
+  defaultMultiplier?: number
+  /** Weight of the 6th-best subject when mode is best5_plus_6th (HKUST bonus) */
+  sixthBonusWeight?: number
+  /** Short official-style formula summary stored in JSON */
+  formulaNote?: string
   bonusNote?: string
   fixedBonus?: number
 }
