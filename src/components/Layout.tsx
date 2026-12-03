@@ -53,9 +53,9 @@ export function Layout() {
         <div className="footer__inner">
           <strong>TWGHs Mrs. Wu York Yu Memorial College</strong>
           <p style={{ margin: '0.35rem 0 0' }}>
-            Admissions Median / LQ / UQ come from JUPAS AF PDFs (2023–2025). Interviews, banding,
-            and yearly competition still affect offers. Confirm weightings on official programme
-            pages before counselling.
+            Admissions Median / LQ / UQ (and per-subject levels where published) come from JUPAS AF
+            PDFs 2016–2025. Interviews, banding, and yearly competition still affect offers. Confirm
+            weightings on official programme pages before counselling.
           </p>
         </div>
       </footer>

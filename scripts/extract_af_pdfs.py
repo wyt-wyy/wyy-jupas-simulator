@@ -7,9 +7,9 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-YEARS = [2023, 2024, 2025]
+YEARS = list(range(2016, 2026))
 TEXT_DIR = Path("/tmp/jupas-af")
-OUT = Path("/agent/wyy-jupas-simulator/src/data/extracted_af.json")
+OUT = Path("/agent/repos/wyy-jupas-simulator/src/data/extracted_af.json")
 
 UNI_ORDER = [
     ("CityU", ["City University of Hong Kong"]),
@@ -20,7 +20,7 @@ UNI_ORDER = [
     ("PolyU", ["The Hong Kong Polytechnic University"]),
     ("HKUST", ["The Hong Kong University of Science and Technology"]),
     ("HKU", ["The University of Hong Kong"]),
-    ("HKMU", ["Hong Kong Metropolitan University"]),
+    ("HKMU", ["Hong Kong Metropolitan University", "The Open University of Hong Kong", "Open University of Hong Kong"]),
 ]
 
 UNI_FULL = {

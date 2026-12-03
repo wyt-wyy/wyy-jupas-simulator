@@ -3,6 +3,7 @@ import { AdmissionsChart } from '../components/AdmissionsChart'
 import { SubjectLevelsPanel } from '../components/SubjectLevelsTable'
 import { TierBadge } from '../components/TierBadge'
 import { useApp } from '../context/AppContext'
+import { AF_YEAR_LABEL } from '../lib/afYears'
 
 function na(v: number | null | undefined): string {
   return v == null ? 'N/A' : String(v)
@@ -122,11 +123,11 @@ export function ProgrammeDetail() {
         </div>
 
         <div className="panel" style={{ marginTop: '1rem' }}>
-          <h2>Admissions 2023–2025 (JUPAS AF)</h2>
+          <h2>Admissions {AF_YEAR_LABEL} (JUPAS AF)</h2>
           <p className="note">
-            Figures extracted from JUPAS Admissions Scores PDFs for local Main Round offers.
-            Interviews, banding, and competition still affect offers. Missing year metrics show as
-            N/A. Do not compare raw scores across universities — scales differ.
+            Figures extracted from JUPAS Admissions Scores PDFs ({AF_YEAR_LABEL}) for local Main
+            Round offers. Interviews, banding, and competition still affect offers. Missing year
+            metrics show as N/A. Do not compare raw scores across universities — scales differ.
           </p>
           <AdmissionsChart admissions={p.admissions} />
           <div className="table-wrap" style={{ marginTop: '1rem' }}>

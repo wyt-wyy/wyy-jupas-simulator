@@ -2,9 +2,9 @@
 
 Client-side web app for **TWGHs Mrs. Wu York Yu Memorial College** students and teachers.
 
-Students enter predicted HKDSE grades, explore JUPAS programmes, compare weighted scores to **2023–2025 JUPAS AF** admissions bands (median / LQ / UQ), and draft a shortlist. Teachers update programme records via JSON or CSV.
+Students enter predicted HKDSE grades, explore JUPAS programmes, compare weighted scores to **2016–2025 JUPAS AF** admissions bands (median / LQ / UQ), and draft a shortlist. Teachers update programme records via JSON or CSV.
 
-> **Disclaimer:** Admissions figures are extracted from official JUPAS Admissions Scores PDFs (AF 2023/2024/2025) for school counselling. Official JUPAS / institution websites prevail. Historical scores are reference only — interviews, banding, and competition affect offers. Requirements and weightings in the dataset are editable counselling defaults unless teachers replace them.
+> **Disclaimer:** Admissions figures are extracted from official JUPAS Admissions Scores PDFs (AF 2016–2025) for school counselling. Official JUPAS / institution websites prevail. Historical scores are reference only — interviews, banding, and competition affect offers. Requirements and weightings in the dataset are editable counselling defaults unless teachers replace them.
 
 ## Run locally
 
@@ -24,7 +24,7 @@ npm run preview
 
 - Four chance tiers with explanations + % vs AF median on explorer cards
 - Programme explorer (search, university/discipline filters, clickable tier chips with counts)
-- Detail pages: requirements fail flags, weighting, 2023–2025 chart/table, official links
+- Detail pages: requirements fail flags, weighting, 2016–2025 chart/table + subject levels, official links
 - Predicted marks: sample profile, level presets (all 5*/5/4), live Best 5, localStorage
 - Shortlist / draft banding helper
 - Teacher import/export JSON (full) and CSV (stats)
@@ -42,7 +42,7 @@ npm run preview
 
 ### Per-subject AF grade levels
 
-Where JUPAS AF PDFs publish them (notably **CityU 2023**, **HKBU**, **Lingnan**, **CUHK**), each `admissions[]` year may include `subjectLevels[]`:
+Where JUPAS AF PDFs publish them (notably **CityU (≤2023)**, **HKBU**, **Lingnan**, **CUHK**), each `admissions[]` year may include `subjectLevels[]`:
 
 ```json
 { "subject": "English Language", "median": "3", "lq": "3", "uq": null }
@@ -52,14 +52,15 @@ Programme detail shows a per-year subject table (N/A when missing). Re-extract w
 
 ### Years
 
-UI and CSV columns use **2023, 2024, 2025** (matching the uploaded AF PDFs). Missing metrics are `null` → **N/A**.
+UI and CSV columns use **2016–2025** (matching the uploaded AF PDFs). Missing metrics are `null` → **N/A**.
 
 ### Re-extract from PDFs
 
 1. Place AF text dumps or update paths in `scripts/extract_af_pdfs.py`.
 2. `python3 scripts/extract_af_pdfs.py` (expects `/tmp/jupas-af/af_YYYY.txt`).
 3. Rebuild `programmes.json` with the project rebuild snippet / teacher workflow.
-4. Spot-check key JS-codes against the PDF before counselling use.
+4. `python3 scripts/rebuild_programmes.py`
+5. Spot-check key JS-codes (e.g. JS1017) against the PDF before counselling use.
 
 ## Tech
 

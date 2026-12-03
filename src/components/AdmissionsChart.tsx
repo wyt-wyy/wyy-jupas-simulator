@@ -22,11 +22,11 @@ export function AdmissionsChart({ admissions }: { admissions: YearStats[] }) {
 
   const hasAny = data.some((d) => d.Median != null || d.LQ != null || d.UQ != null)
   if (!hasAny) {
-    return <p className="muted">No admissions chart data available for 2024–2026.</p>
+    return <p className="muted">No admissions chart data available for the AF years in this dataset.</p>
   }
 
   return (
-    <div className="stat-chart">
+    <div className="stat-chart stat-chart--wide">
       <ResponsiveContainer width="100%" height="100%">
         <LineChart data={data} margin={{ top: 8, right: 12, left: 0, bottom: 0 }}>
           <CartesianGrid stroke="rgba(20,36,31,0.08)" strokeDasharray="3 3" />

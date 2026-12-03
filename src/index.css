@@ -758,6 +758,10 @@ table.data th {
   height: 260px;
 }
 
+.stat-chart--wide {
+  height: 320px;
+}
+
 .subject-levels h3 {
   margin-top: 0.25rem;
 }

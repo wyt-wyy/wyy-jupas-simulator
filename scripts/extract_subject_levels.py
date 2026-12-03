@@ -9,7 +9,7 @@ from pathlib import Path
 
 TEXT_DIR = Path("/tmp/jupas-af")
 OUT = Path("/agent/repos/wyy-jupas-simulator/src/data/subject_levels.json")
-YEARS = [2023, 2024, 2025]
+YEARS = list(range(2016, 2026))
 
 GRADE_TOK = r"(?:5\*\*|5\*|Attained|A|Unattained|\d+(?:\.\d+)?|[1-5])"
 GRADE_RE = re.compile(rf"^{GRADE_TOK}$", re.I)
@@ -26,6 +26,8 @@ def split_sections(text: str) -> dict[str, str]:
         ("HKUST", "The Hong Kong University of Science and Technology"),
         ("HKU", "The University of Hong Kong"),
         ("HKMU", "Hong Kong Metropolitan University"),
+        ("HKMU", "The Open University of Hong Kong"),
+        ("HKMU", "Open University of Hong Kong"),
     ]
     # also catch OCR-split Lingnan headers
     alt = [("Lingnan", "Lin gnan University"), ("Lingnan", "Ling nan University")]
@@ -418,7 +420,8 @@ def main() -> None:
             "Lingnan": parse_lingnan,
             "CUHK": parse_cuhk,
         }
-        if year == 2023 and "CityU" in sections:
+        # CityU AF often publishes Median/LQ subject levels through ~2023
+        if "CityU" in sections and year <= 2023:
             parsers["CityU"] = parse_cityu_2023
 
         for uni, parser in parsers.items():

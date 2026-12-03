@@ -1,4 +1,5 @@
 import type { Programme, ProgrammeDataset, YearStats } from '../types'
+import { AF_YEARS } from './afYears'
 
 function isProgramme(p: unknown): p is Programme {
   if (!p || typeof p !== 'object') return false
@@ -51,6 +52,7 @@ function yearField(p: Programme, year: number, field: keyof YearStats): string {
 }
 
 export function programmesToCsv(programmes: Programme[]): string {
+  const yearHeaders = AF_YEARS.flatMap((y) => [`median_${y}`, `lq_${y}`, `uq_${y}`])
   const headers = [
     'jupasCode',
     'name',
@@ -63,15 +65,7 @@ export function programmesToCsv(programmes: Programme[]): string {
     'scaleNote',
     'csdRequired',
     'electivesMin',
-    'median_2023',
-    'lq_2023',
-    'uq_2023',
-    'median_2024',
-    'lq_2024',
-    'uq_2024',
-    'median_2025',
-    'lq_2025',
-    'uq_2025',
+    ...yearHeaders,
     'programmeUrl',
     'admissionsUrl',
     'jupasUrl',
@@ -90,15 +84,11 @@ export function programmesToCsv(programmes: Programme[]): string {
       p.weighting.scaleNote,
       String(p.requirements.csdRequired),
       String(p.requirements.electivesMin),
-      yearField(p, 2024, 'median'),
-      yearField(p, 2024, 'lq'),
-      yearField(p, 2024, 'uq'),
-      yearField(p, 2025, 'median'),
-      yearField(p, 2025, 'lq'),
-      yearField(p, 2025, 'uq'),
-      yearField(p, 2026, 'median'),
-      yearField(p, 2026, 'lq'),
-      yearField(p, 2026, 'uq'),
+      ...AF_YEARS.flatMap((y) => [
+        yearField(p, y, 'median'),
+        yearField(p, y, 'lq'),
+        yearField(p, y, 'uq'),
+      ]),
       p.links.programme ?? '',
       p.links.universityAdmissions ?? '',
       p.links.jupas ?? '',
@@ -164,15 +154,19 @@ export function mergeCsvIntoProgrammes(csv: string, existing: Programme[]): Prog
     if (!code) continue
 
     const current = byCode.get(code)
-    const admissions = (years: number[]): YearStats[] =>
-      years.map((year) => ({
-        year,
-        median: numOrNull(cols[idx(`median_${year}`)] ?? ''),
-        lq: numOrNull(cols[idx(`lq_${year}`)] ?? ''),
-        uq: numOrNull(cols[idx(`uq_${year}`)] ?? ''),
-        intake: current?.admissions.find((a) => a.year === year)?.intake ?? null,
-        offers: current?.admissions.find((a) => a.year === year)?.offers ?? null,
-      }))
+    const admissions = (years: readonly number[]): YearStats[] =>
+      years.map((year) => {
+        const prev = current?.admissions.find((a) => a.year === year)
+        return {
+          year,
+          median: numOrNull(cols[idx(`median_${year}`)] ?? ''),
+          lq: numOrNull(cols[idx(`lq_${year}`)] ?? ''),
+          uq: numOrNull(cols[idx(`uq_${year}`)] ?? ''),
+          intake: prev?.intake ?? null,
+          offers: prev?.offers ?? null,
+          subjectLevels: prev?.subjectLevels ?? [],
+        }
+      })
 
     if (current) {
       if (idx('name') >= 0 && cols[idx('name')]) current.name = cols[idx('name')]
@@ -188,7 +182,7 @@ export function mergeCsvIntoProgrammes(csv: string, existing: Programme[]): Prog
       if (idx('admissionsUrl') >= 0 && cols[idx('admissionsUrl')])
         current.links.universityAdmissions = cols[idx('admissionsUrl')]
       if (idx('jupasUrl') >= 0 && cols[idx('jupasUrl')]) current.links.jupas = cols[idx('jupasUrl')]
-      current.admissions = admissions([2023, 2024, 2025])
+      current.admissions = admissions(AF_YEARS)
       byCode.set(code, current)
     } else {
       const stub: Programme = {
@@ -217,7 +211,7 @@ export function mergeCsvIntoProgrammes(csv: string, existing: Programme[]): Prog
           scaleNote: cols[idx('scaleNote')] || 'Standard DSE: 5**=7 … 1=1',
           multipliers: {},
         },
-        admissions: admissions([2023, 2024, 2025]),
+        admissions: admissions(AF_YEARS),
         links: {
           programme: cols[idx('programmeUrl')] || undefined,
           universityAdmissions: cols[idx('admissionsUrl')] || undefined,

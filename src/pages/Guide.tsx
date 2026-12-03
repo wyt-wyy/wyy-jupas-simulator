@@ -54,8 +54,9 @@ export function Guide() {
       <div className="panel" style={{ marginTop: '1rem' }}>
         <h3>Data years in this build</h3>
         <p>
-          Integrated from JUPAS Admissions Scores PDFs for <strong>2023, 2024 and 2025</strong>.
-          Missing metrics show as <strong>N/A</strong>. Teachers can still import/export JSON or CSV.
+          Integrated from JUPAS Admissions Scores PDFs for <strong>2016–2025</strong>, including
+          per-subject DSE levels where the PDFs publish them. Missing metrics/subjects show as{' '}
+          <strong>N/A</strong>. Teachers can still import/export JSON or CSV.
         </p>
         <div className="cta-row">
           <Link className="btn btn-solid" to="/marks">

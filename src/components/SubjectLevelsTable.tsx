@@ -1,3 +1,4 @@
+import { AF_YEAR_LABEL } from '../lib/afYears'
 import type { SubjectLevelStat, YearStats } from '../types'
 
 function cell(v: string | null | undefined): string {
@@ -6,13 +7,14 @@ function cell(v: string | null | undefined): string {
 
 export function SubjectLevelsPanel({ admissions }: { admissions: YearStats[] }) {
   const years = [...admissions].sort((a, b) => a.year - b.year)
-  const anyDetail = years.some((y) => (y.subjectLevels?.length ?? 0) > 0)
+  const withDetail = years.filter((y) => (y.subjectLevels?.length ?? 0) > 0)
+  const without = years.filter((y) => !(y.subjectLevels?.length ?? 0))
 
-  if (!anyDetail) {
+  if (!withDetail.length) {
     return (
       <p className="muted" style={{ marginTop: '1rem' }}>
-        Per-subject AF grade levels are not published for this programme in the 2023–2025 PDFs (or
-        could not be extracted). Overall Median / LQ / UQ above remain the reference.
+        Per-subject AF grade levels are not published for this programme in the {AF_YEAR_LABEL} PDFs
+        (or could not be extracted). Overall Median / LQ / UQ above remain the reference.
       </p>
     )
   }
@@ -22,28 +24,22 @@ export function SubjectLevelsPanel({ admissions }: { admissions: YearStats[] }) 
       <h3>Per-subject DSE levels (AF reference)</h3>
       <p className="muted">
         Grades of applicants at the median / LQ / UQ position on the AF list — not a single
-        student’s profile. Elective columns are generic slots as published. N/A = not published for
-        that year or percentile.
+        student’s profile. Elective columns are generic slots as published. Coverage varies by
+        university and year ({AF_YEAR_LABEL}).
       </p>
-      {years.map((y) => (
+      {withDetail.map((y) => (
         <YearSubjectTable key={y.year} year={y.year} levels={y.subjectLevels ?? []} />
       ))}
+      {without.length ? (
+        <p className="muted" style={{ marginTop: '0.85rem' }}>
+          No per-subject table in AF PDF for: {without.map((y) => y.year).join(', ')} (N/A).
+        </p>
+      ) : null}
     </div>
   )
 }
 
 function YearSubjectTable({ year, levels }: { year: number; levels: SubjectLevelStat[] }) {
-  if (!levels.length) {
-    return (
-      <div className="subject-year-block">
-        <h4>{year}</h4>
-        <p className="muted" style={{ margin: 0 }}>
-          No per-subject grade table in the AF PDF for this year.
-        </p>
-      </div>
-    )
-  }
-
   const showUq = levels.some((l) => l.uq != null)
 
   return (

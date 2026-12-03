@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { TierBadge } from '../components/TierBadge'
 import { useApp } from '../context/AppContext'
+import { AF_YEAR_LABEL } from '../lib/afYears'
 import { TIER_LABELS, type ChanceTier } from '../types'
 
 export function Explorer() {
@@ -61,7 +62,7 @@ export function Explorer() {
       <h2>Find programmes that fit your profile</h2>
       <p className="section__lead">
         Search by JS-code, name, university, or faculty. Tier chips show live counts from your
-        predicted marks (AF 2023–2025 reference).
+        predicted marks (AF {AF_YEAR_LABEL} reference).
       </p>
 
       <div className="tier-chips" role="group" aria-label="Filter by chance tier">
@@ -123,7 +124,7 @@ export function Explorer() {
           </div>
         </div>
         <p className="muted" style={{ margin: 0 }}>
-          Showing {filtered.length} of {evaluations.length} programmes · AF years 2023–2025
+          Showing {filtered.length} of {evaluations.length} programmes · AF years {AF_YEAR_LABEL}
         </p>
       </div>
 
