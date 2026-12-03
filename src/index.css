@@ -758,6 +758,22 @@ table.data th {
   height: 260px;
 }
 
+.subject-levels h3 {
+  margin-top: 0.25rem;
+}
+
+.subject-year-block {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.subject-year-block h4 {
+  font-family: var(--font-display);
+  color: var(--teal-deep);
+  margin-bottom: 0.45rem;
+}
+
 .howto-steps {
   display: grid;
   gap: 1rem;

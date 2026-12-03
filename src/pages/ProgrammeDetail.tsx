@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { AdmissionsChart } from '../components/AdmissionsChart'
+import { SubjectLevelsPanel } from '../components/SubjectLevelsTable'
 import { TierBadge } from '../components/TierBadge'
 import { useApp } from '../context/AppContext'
 
@@ -156,6 +157,7 @@ export function ProgrammeDetail() {
               </tbody>
             </table>
           </div>
+          <SubjectLevelsPanel admissions={p.admissions} />
         </div>
 
         <div className="panel" style={{ marginTop: '1rem' }}>

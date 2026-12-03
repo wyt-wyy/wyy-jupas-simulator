@@ -58,6 +58,14 @@ export interface WeightingRule {
   fixedBonus?: number
 }
 
+/** Per-subject DSE level published in AF tables (median/LQ/UQ applicants). */
+export interface SubjectLevelStat {
+  subject: string
+  median: string | null
+  lq: string | null
+  uq: string | null
+}
+
 export interface YearStats {
   year: number
   median: number | null
@@ -65,6 +73,9 @@ export interface YearStats {
   uq: number | null
   intake: number | null
   offers: number | null
+  scaleNote?: string
+  /** AF per-subject grade levels when the PDF publishes them; empty if N/A */
+  subjectLevels?: SubjectLevelStat[]
 }
 
 export interface Programme {

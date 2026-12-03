@@ -39,6 +39,17 @@ npm run preview
 | Scoring / tiers | `src/lib/scoring.ts` |
 | Browser import override | `localStorage` → `wyy-jupas-programmes-override` |
 
+
+### Per-subject AF grade levels
+
+Where JUPAS AF PDFs publish them (notably **CityU 2023**, **HKBU**, **Lingnan**, **CUHK**), each `admissions[]` year may include `subjectLevels[]`:
+
+```json
+{ "subject": "English Language", "median": "3", "lq": "3", "uq": null }
+```
+
+Programme detail shows a per-year subject table (N/A when missing). Re-extract with `scripts/extract_subject_levels.py` after refreshing `/tmp/jupas-af/af_YYYY.txt`.
+
 ### Years
 
 UI and CSV columns use **2023, 2024, 2025** (matching the uploaded AF PDFs). Missing metrics are `null` → **N/A**.
