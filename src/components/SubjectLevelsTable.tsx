@@ -24,8 +24,9 @@ export function SubjectLevelsPanel({ admissions }: { admissions: YearStats[] }) 
       <h3>Per-subject DSE levels (AF reference)</h3>
       <p className="muted">
         Grades of applicants at the median / LQ / UQ position on the AF list — not a single
-        student’s profile. Elective columns are generic slots as published. Coverage varies by
-        university and year ({AF_YEAR_LABEL}).
+        student’s profile. Each subject percentile is calculated separately in AF tables, so an LQ
+        level can be higher than the median for that subject. Elective columns are generic slots as
+        published. Coverage varies by university and year ({AF_YEAR_LABEL}).
       </p>
       {withDetail.map((y) => (
         <YearSubjectTable key={y.year} year={y.year} levels={y.subjectLevels ?? []} />
