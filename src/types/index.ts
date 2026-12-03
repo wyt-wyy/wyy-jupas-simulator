@@ -51,7 +51,7 @@ export interface CategoryWeightRule {
 }
 
 export interface WeightingRule {
-  mode: 'best5' | 'best6' | 'best5_plus_6th' | 'custom'
+  mode: 'best5' | 'best6' | 'best5_plus_6th' | 'best5_max_heavier' | 'custom'
   /** Human-readable scale note, e.g. "5**=7 … 1=1" */
   scaleNote: string
   /** Named counselling scale used when customScale is absent */
@@ -68,10 +68,17 @@ export interface WeightingRule {
   defaultMultiplier?: number
   /** Weight of the 6th-best subject when mode is best5_plus_6th (HKUST bonus) */
   sixthBonusWeight?: number
+  /**
+   * CUHK-style Best 5: at most this many subjects may use multipliers &gt; 1;
+   * choose the Best-5 + heavier combo that maximises the total (e.g. JS4601 → 3).
+   */
+  maxHeavierSubjects?: number
   /** Short official-style formula summary stored in JSON */
   formulaNote?: string
   bonusNote?: string
   fixedBonus?: number
+  /** Provenance for official overlays */
+  source?: string
 }
 
 /** Per-subject DSE level published in AF tables (median/LQ/UQ applicants). */

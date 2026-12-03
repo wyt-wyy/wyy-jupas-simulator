@@ -1,0 +1,1126 @@
+{
+  "meta": {
+    "title": "Official / AF-documented programme weightings",
+    "primarySource": "https://admission.cuhk.edu.hk/wp-content/uploads/2026/10/Admission-Grades-2026.pdf",
+    "count": 75
+  },
+  "byCode": {
+    "JS4601": {
+      "mode": "best5_max_heavier",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5,
+        "Mathematics": 1.5,
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2,
+        "Biology": 2,
+        "Chemistry": 2,
+        "Physics": 2,
+        "Economics": 1.5,
+        "Geography": 1.5,
+        "ICT": 1.5,
+        "Technology and Living": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Science (JS4601): Best 5. Eng/Math ×1.5; M1/M2 ×2; Bio/Chem/Phys ×2; Econ/Geog/ICT/Tech&Living(FST) ×1.5. Max 3 subjects weighted heavier (choose combo that maximises score).",
+      "bonusNote": "Official note: a maximum of 3 subjects will be weighted heavier in the Best 5 total.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials",
+      "maxHeavierSubjects": 3
+    },
+    "JS4648": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 2,
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2,
+        "Biology": 2,
+        "Chemistry": 2,
+        "Physics": 2,
+        "Geography": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK EESC (JS4648): Best 5. Eng×2, Math×2, M1/M2×2, Bio/Chem/Phys×2, Geography×1.5.",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4682": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics Extended Module 1 (M1)": 3.5,
+        "Mathematics Extended Module 2 (M2)": 3.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Enrichment Mathematics (JS4682): Best 5. M1 or M2 ×3.5.",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4690": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Physics": 2,
+        "Mathematics": 1.5,
+        "Mathematics Extended Module 1 (M1)": 1.5,
+        "Mathematics Extended Module 2 (M2)": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Theoretical Physics (JS4690): Best 5. Physics×2; Math/M1/M2×1.5.",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4719": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Risk Management Science (JS4719): Best 5. Math×2; M1/M2×2.",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4750": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2,
+        "Physics": 2,
+        "Geography": 2,
+        "Mathematics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Aerospace Science & Earth Informatics (JS4750): Best 5. M1/M2/Physics/Geography×2; Math×1.5.",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4412": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2,
+        "Biology": 1.5,
+        "Chemistry": 1.5,
+        "Physics": 1.5,
+        "ICT": 1.5,
+        "Design and Applied Technology": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Engineering-related (JS4412): Best 5. Math×2; M1/M2×2; Bio/Chem/Phys/DAT/ICT×1.5 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4434": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 1.5,
+        "Mathematics Extended Module 2 (M2)": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Electronic Engineering (JS4434): Best 5. Math×2; M1/M2×1.5; Physics×1.5 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4240": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 2,
+        "Mathematics": 2
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK (JS4240): Best 5. English×2; Mathematics×2 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4254": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 2
+      },
+      "preferredSubjects": [
+        "English Language"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK (JS4254): Best 5 including English. English×2 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4264": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 2,
+        "Mathematics": 2
+      },
+      "preferredSubjects": [
+        "Chinese Language",
+        "English Language",
+        "Mathematics"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK BBA-JD (JS4264): Best 5 including Chi/Eng/Math. Eng×2; Math×2 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4329": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Chinese Language": 2
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK (JS4329): Best 5. Chinese×2 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4331": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 2
+      },
+      "preferredSubjects": [
+        "Chinese Language"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK (JS4331): Best 5 including Chinese. English×2 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4343": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2,
+        "Chinese Language": 1.5,
+        "English Language": 1.5
+      },
+      "preferredSubjects": [
+        "English Language"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK (JS4343): Best 5 including English. Math×2; M1/M2×2; Chi/Eng×1.5 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4386": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK (JS4386): Best 5. Math×2; M1/M2×2 (+ listed electives preference in AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4733": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2,
+        "Biology": 1.5,
+        "Chemistry": 1.5,
+        "ICT": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK (JS4733): Best 5. M1/M2×2; Bio/Chem/ICT/Phys×1.5 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4903": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 2
+      },
+      "preferredSubjects": [
+        "English Language"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK LLB (JS4903): Best 5 including English. English×2 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4801": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.3
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK (JS4801): Best 5. English×1.3 (AF).",
+      "bonusNote": "",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4501": {
+      "mode": "best6",
+      "scoreScale": "standard7",
+      "scaleNote": "CUHK MBChB scale: 5**=7 … 1=1.",
+      "multipliers": {},
+      "preferredSubjects": [
+        "Chinese Language",
+        "English Language",
+        "Mathematics",
+        "Biology"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK MBChB (JS4501): 6 graded subjects; Chi/Eng/Math + best Bio/Chem must be included. Scale 5**=7 (not 8.5).",
+      "bonusNote": "Special M1/M2 replacement rule — confirm on Faculty of Medicine site.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4502": {
+      "mode": "best6",
+      "scoreScale": "standard7",
+      "scaleNote": "CUHK MBChB scale: 5**=7 … 1=1.",
+      "multipliers": {},
+      "preferredSubjects": [
+        "Chinese Language",
+        "English Language",
+        "Mathematics",
+        "Biology"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK MBChB-GPS (JS4502): 6 graded subjects; Chi/Eng/Math + best Bio/Chem must be included. Scale 5**=7.",
+      "bonusNote": "Special M1/M2 replacement rule — confirm on Faculty of Medicine site.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4018": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Chinese Language": 1.2
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Chinese Language and Literature (JS4018): Best 5. Chinese×1.2 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4032": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK English (JS4032): Best 5. English×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4070": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.2
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Linguistics (JS4070): Best 5. English×1.2 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4094": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Chinese Language": 1.5
+      },
+      "preferredSubjects": [
+        "Chinese Language",
+        "English Language"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Philosophy (JS4094): Best 5 including Chinese & English. Chinese×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4100": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Public Humanities (JS4100): Best 5. English×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4109": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.25
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Religious Studies (JS4109): Best 5. English×1.25 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4136": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.25
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Chinese Studies (JS4136): Best 5. English×1.25 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4226": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 1.5,
+        "Mathematics Extended Module 1 (M1)": 1.5,
+        "Mathematics Extended Module 2 (M2)": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Hospitality and Real Estate (JS4226): Best 5. Math×1.5; M1/M2×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4238": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.25
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Insurance, Financial & Actuarial Analysis (JS4238): Best 5. English×1.25 (+ best Chem/Econ/ICT preference in AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4252": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 1.5,
+        "Mathematics Extended Module 1 (M1)": 1.5,
+        "Mathematics Extended Module 2 (M2)": 1.5,
+        "Chemistry": 1.5,
+        "Economics": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Quantitative Finance (JS4252): Best 5. Math/M1/M2/Chem/Econ/Phys preference ×1.5 (AF approximation).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4276": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 1.5,
+        "Mathematics Extended Module 1 (M1)": 1.5,
+        "Mathematics Extended Module 2 (M2)": 1.5,
+        "Chemistry": 1.5,
+        "Economics": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Interdisciplinary Major Programme in Global Economics & Finance (JS4276): Best 5 with listed ×1.5 preferences (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4361": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2,
+        "Economics": 1.5,
+        "ICT": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Mathematics Education (JS4361): Best 5. Math/M1/M2×2; Econ/ICT/Phys×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4372": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 1.5,
+        "Mathematics Extended Module 1 (M1)": 1.5,
+        "Mathematics Extended Module 2 (M2)": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK BEd Early Childhood Education (JS4372): Best 5. Math×1.5; M1/M2×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4408": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Physics": 1.5,
+        "Biology": 1.25,
+        "Chemistry": 1.25,
+        "Design and Applied Technology": 1.25,
+        "ICT": 1.25
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Automation / AI Engineering (JS4408): Best 5. Math×2; Physics×1.5; Bio/Chem/DAT/ICT×1.25 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4416": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2,
+        "Biology": 1.5,
+        "Chemistry": 1.5,
+        "Economics": 1.5,
+        "ICT": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Computational Data Science (JS4416): Best 5. Math/M1/M2×2; Bio/Chem/Econ/ICT/Phys×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4428": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Chinese Language": 1.25,
+        "Biology": 1.5,
+        "BAFS": 1.5,
+        "Chemistry": 1.5,
+        "Economics": 1.5,
+        "ICT": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Financial Technology (JS4428): Best 5. Chinese×1.25; Bio/BAFS/Chem/Econ/ICT/Phys×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4446": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 1.75,
+        "Mathematics Extended Module 2 (M2)": 1.75,
+        "Biology": 1.5,
+        "Chemistry": 1.5,
+        "Design and Applied Technology": 1.5,
+        "ICT": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Information Engineering (JS4446): Best 5. Math×2; M1/M2×1.75; Bio/Chem/DAT/ICT/Phys×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4458": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Biology": 1.5,
+        "BAFS": 1.5,
+        "Chemistry": 1.5,
+        "Economics": 1.5,
+        "ICT": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Systems Engineering & Engineering Management (JS4458): Best 5. Math×2; listed electives×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4460": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics Extended Module 1 (M1)": 1.5,
+        "Mathematics Extended Module 2 (M2)": 1.5,
+        "Biology": 1.5,
+        "Chemistry": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Biomedical Engineering (JS4460): Best 5. M1/M2×1.5; Bio/Chem/Phys×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4462": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Biology": 1.5,
+        "Chemistry": 1.5,
+        "Design and Applied Technology": 1.5,
+        "ICT": 1.5,
+        "Physics": 1.5,
+        "Economics": 1.2,
+        "Geography": 1.2
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Energy Engineering (JS4462): Best 5. Math×2; science/ICT×1.5; Econ/Geog×1.2 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4468": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Chinese Language": 1.25,
+        "English Language": 1.25,
+        "Biology": 1.5,
+        "Chemistry": 1.5,
+        "ICT": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Artificial Intelligence (JS4468): Best 5. Chi/Eng×1.25; Bio/Chem/ICT/Phys×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4470": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 1.5,
+        "Mathematics Extended Module 1 (M1)": 1.25,
+        "Mathematics Extended Module 2 (M2)": 1.25,
+        "Chemistry": 1.25,
+        "Physics": 1.25
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Materials Science & Engineering (JS4470): Best 5. Math×1.5; M1/M2/Chem/Phys×1.25 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4513": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Physics": 1.2
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Nursing (JS4513): Best 5. Physics×1.2 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4525": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5,
+        "Mathematics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Pharmacy (JS4525): Best 5. English×1.5; Mathematics×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4542": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5,
+        "Biology": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Chinese Medicine (JS4542): Best 5. English×1.5; Biology×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4550": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Chemistry": 1.5
+      },
+      "preferredSubjects": [
+        "Chinese Language",
+        "English Language",
+        "Mathematics",
+        "Biology"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Biomedical Sciences (JS4550): Best 5. Chemistry×1.5; Chi/Eng/Math + best Bio/Chem must be considered (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4760": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 1.5,
+        "Economics": 1.5,
+        "ICT": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Interdisciplinary Data Analytics & X Double Major (JS4760): Best 5. Math×1.5; Econ or ICT×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4812": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5,
+        "Mathematics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Architectural Studies (JS4812): Best 5. English×1.5; Mathematics×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4824": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 1.5,
+        "Mathematics Extended Module 1 (M1)": 1.5,
+        "Mathematics Extended Module 2 (M2)": 1.5,
+        "Chemistry": 1.5,
+        "Economics": 1.5,
+        "Physics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Economics (JS4824): Best 5. Math/M1/M2/Chem/Econ/Phys preference ×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4836": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Geography": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Geography & Resource Management (JS4836): Best 5. Geography×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4848": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5,
+        "Chinese Language": 1.25
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Government & Public Administration (JS4848): Best 5. English×1.5; Chinese×1.25 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4850": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5,
+        "Chinese Language": 1.3
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Journalism and Communication (JS4850): Best 5. English×1.5; Chinese×1.3 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4862": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Psychology (JS4862): Best 5. Mathematics×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4886": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Sociology (JS4886): Best 5. English×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4892": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Global Studies (JS4892): Best 5. English×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4006": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Anthropology (JS4006): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4044": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Fine Arts (JS4044): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4056": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK History (JS4056): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4068": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Japanese Studies (JS4068): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4082": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Music (JS4082): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4123": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Translation (JS4123): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4202": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Integrated BBA (JS4202): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4214": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Global Business Studies (JS4214): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4838": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Urban Studies (JS4838): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4874": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Social Work (JS4874): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4893": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Data Science and Policy Studies (JS4893): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4898": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Diplomacy and International Studies (JS4898): Best 5 equal weight (no subject weighting in AF table).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4020": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Cultural Studies (JS4020): Best 5 equal weight (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4022": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Cultural Management (JS4022): Best 5 equal weight (AF) — override previous business generic.",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4320": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Community Health Practice / related (JS4320): Best 5 equal weight (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4401": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Mathematics": 2,
+        "Mathematics Extended Module 1 (M1)": 2,
+        "Mathematics Extended Module 2 (M2)": 2,
+        "Physics": 1.5,
+        "Biology": 1.5,
+        "Chemistry": 1.5,
+        "ICT": 1.5,
+        "Design and Applied Technology": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Engineering broad-based (JS4401): Best 5. Math/M1/M2×2; science/ICT/DAT×1.5 (AF-style engineering).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4537": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5,
+        "Biology": 1.5,
+        "Chemistry": 1.5,
+        "Economics": 1.5
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Public Health (JS4537): Best 5. English×1.5; best of Bio/Chem/Econ/related ×1.5 (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4633": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {},
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Science-related (JS4633): Best 5 equal weight pending clearer AF name match.",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4725": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "Chemistry": 1.5,
+        "Biology": 1.5
+      },
+      "preferredSubjects": [
+        "Biology",
+        "Chemistry"
+      ],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Biotechnology / Healthcare Management (JS4725): Best 5. Chem×1.5; best Bio/Chem must be included (AF).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    },
+    "JS4858": {
+      "mode": "best5",
+      "scoreScale": "extended85",
+      "scaleNote": "CUHK AF: 5**=8.5, 5*=7, 5=5.5, 4=4… (except MBChB uses 5**=7).",
+      "multipliers": {
+        "English Language": 1.5,
+        "Chinese Language": 1.3
+      },
+      "preferredSubjects": [],
+      "defaultMultiplier": 1,
+      "formulaNote": "CUHK Global Communication (JS4858): Best 5. English×1.5; Chinese×1.3 (aligned with Journalism AF family).",
+      "bonusNote": "Confirm on CUHK OAFA / programme page each cycle.",
+      "source": "CUHK Admission Grades 2026 / Faculty of Science JUPAS materials"
+    }
+  }
+}

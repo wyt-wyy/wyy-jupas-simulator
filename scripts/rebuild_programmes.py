@@ -36,6 +36,18 @@ MANUAL_NAMES = {
     "JS1001": "BBA Global Business",
     "JS1007": "BBA Marketing",
     "JS4501": "Medicine (MBChB) Programme",
+    "JS4601": "Science (broad-based)",
+    "JS4648": "Earth and Environmental Sciences",
+    "JS4682": "Enrichment Mathematics",
+    "JS4690": "Enrichment Stream in Theoretical Physics",
+    "JS4719": "Risk Management Science",
+    "JS4401": "Engineering (broad-based)",
+    "JS4725": "Biotechnology, Entrepreneurship and Healthcare Management",
+    "JS4537": "Public Health",
+    "JS4858": "Global Communication",
+    "JS4020": "Cultural Studies",
+    "JS4022": "Cultural Management",
+
     "JS3060": "Accounting and Finance - BBA (Hons) Scheme",
     "JS7101": "Bachelor of Arts (Hons) in Chinese",
     "JS8001": "BA in Creative Music and Digital Arts",
@@ -277,6 +289,8 @@ def main() -> None:
     subject = json.loads((ROOT / "src/data/subject_levels.json").read_text())["byCode"]
     intros_path = ROOT / "src/data/programme_intros.json"
     intros = json.loads(intros_path.read_text())["byCode"] if intros_path.exists() else {}
+    official_path = ROOT / "src/data/official_weightings.json"
+    official = json.loads(official_path.read_text())["byCode"] if official_path.exists() else {}
 
     programmes = []
     for rec in extracted["programmes"]:
@@ -341,6 +355,15 @@ def main() -> None:
         )
         jupas_link = intro_rec.get("url") or f"https://www.jupas.edu.hk/en/programmes-offered/"
         weighting = default_weighting(disc, uni, scale, code)
+        if code in official:
+            # Official / AF-documented overlay wins over discipline generics
+            ov = official[code]
+            weighting = {
+                **weighting,
+                **{k: v for k, v in ov.items() if k != "source"},
+                "bonusNote": ov.get("bonusNote") or weighting.get("bonusNote"),
+                "source": ov.get("source"),
+            }
         programmes.append(
             {
                 "id": code.lower(),
@@ -373,8 +396,8 @@ def main() -> None:
 
     out = {
         "meta": {
-            "title": "WYY JUPAS Dataset (AF 2016–2025 + subject levels + weighting docs)",
-            "version": "3.1.0",
+            "title": "WYY JUPAS Dataset (AF 2016–2025 + official weight overlays)",
+            "version": "3.2.0",
             "updated": "2026-05-03",
             "years": YEARS,
             "disclaimer": (

@@ -103,7 +103,8 @@ type ScoredSubject = {
 /**
  * AF-comparable weighted score.
  * Supports fixed subject multipliers, category pick-rules (e.g. best Science ×2),
- * Best 5 / Best 6, and HKUST Best-5 + 6th-subject bonus.
+ * Best 5 / Best 6, HKUST Best-5 + 6th-subject bonus, and CUHK Best-5 with
+ * max-N heavier subjects (choose the maximising combination).
  */
 export function computeWeightedScore(
   programme: Programme,
@@ -122,6 +123,11 @@ export function computeWeightedScore(
   }
 
   if (pool.length === 0) return null
+
+  if (weighting.mode === 'best5_max_heavier') {
+    const total = scoreBest5MaxHeavier(pool, weighting)
+    return Math.round((total + (weighting.fixedBonus ?? 0)) * 100) / 100
+  }
 
   const assigned = assignMultipliers(pool, weighting)
   assigned.sort((a, b) => b.weighted - a.weighted || b.points - a.points)
@@ -159,6 +165,63 @@ export function computeWeightedScore(
 
   total += weighting.fixedBonus ?? 0
   return Math.round(total * 100) / 100
+}
+
+/**
+ * CUHK Science-style Best 5: each subject may have a heavier multiplier, but at most
+ * `maxHeavierSubjects` of the five may use it. Enumerate combinations and keep the max.
+ */
+function scoreBest5MaxHeavier(pool: ScoredSubject[], weighting: WeightingRule): number {
+  const maxHeavier = weighting.maxHeavierSubjects ?? 3
+  const bestN = 5
+  const subjects = pool.map((s) => ({
+    subject: s.subject,
+    points: s.points,
+    heavier: weighting.multipliers[s.subject] ?? 1,
+  }))
+
+  if (subjects.length <= bestN) {
+    return scoreComboMaxHeavier(subjects, maxHeavier)
+  }
+
+  let best = 0
+  for (const combo of combinations(subjects, bestN)) {
+    best = Math.max(best, scoreComboMaxHeavier(combo, maxHeavier))
+  }
+  return best
+}
+
+function scoreComboMaxHeavier(
+  combo: { subject: string; points: number; heavier: number }[],
+  maxHeavier: number,
+): number {
+  // Start with all ×1, then add the largest gains from applying heavier weights.
+  let total = combo.reduce((sum, s) => sum + s.points, 0)
+  const gains = combo
+    .filter((s) => s.heavier > 1)
+    .map((s) => s.points * (s.heavier - 1))
+    .sort((a, b) => b - a)
+  for (const g of gains.slice(0, maxHeavier)) total += g
+  return total
+}
+
+function combinations<T>(arr: T[], k: number): T[][] {
+  if (k <= 0) return [[]]
+  if (k > arr.length) return []
+  const out: T[][] = []
+  const walk = (start: number, path: T[]) => {
+    if (path.length === k) {
+      out.push([...path])
+      return
+    }
+    for (let i = start; i < arr.length; i++) {
+      path.push(arr[i])
+      walk(i + 1, path)
+      path.pop()
+    }
+  }
+  walk(0, [])
+  return out
 }
 
 function assignMultipliers(pool: ScoredSubject[], weighting: WeightingRule): ScoredSubject[] {

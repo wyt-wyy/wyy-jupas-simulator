@@ -81,22 +81,30 @@ export function ProgrammeDetail() {
               {p.weighting.scoreScale ?? 'standard7'} · {p.weighting.scaleNote}
             </p>
             {p.weighting.formulaNote ? <p>{p.weighting.formulaNote}</p> : null}
+            {p.weighting.mode === 'best5_max_heavier' && p.weighting.maxHeavierSubjects != null ? (
+              <p className="note" style={{ marginTop: '0.5rem' }}>
+                At most {p.weighting.maxHeavierSubjects} subjects in the Best 5 may use a heavier
+                multiplier — the app picks the combination that maximises your score.
+              </p>
+            ) : null}
             {Object.keys(p.weighting.multipliers).length || p.weighting.categoryRules?.length ? (
               <div className="table-wrap">
                 <table className="data">
                   <thead>
                     <tr>
                       <th>Subject / category</th>
-                      <th>Multiplier</th>
+                      <th>Heavier weight</th>
                     </tr>
                   </thead>
                   <tbody>
-                    {Object.entries(p.weighting.multipliers).map(([subject, mult]) => (
-                      <tr key={subject}>
-                        <td>{subject}</td>
-                        <td>×{mult}</td>
-                      </tr>
-                    ))}
+                    {[...Object.entries(p.weighting.multipliers)]
+                      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+                      .map(([subject, mult]) => (
+                        <tr key={subject}>
+                          <td>{subject}</td>
+                          <td>×{mult}</td>
+                        </tr>
+                      ))}
                     {(p.weighting.categoryRules ?? []).map((rule) => (
                       <tr key={rule.id}>
                         <td>
@@ -121,6 +129,7 @@ export function ProgrammeDetail() {
             {p.weighting.bonusNote && p.weighting.bonusNote !== p.weighting.formulaNote ? (
               <p className="muted">{p.weighting.bonusNote}</p>
             ) : null}
+            {p.weighting.source ? <p className="muted">Source: {p.weighting.source}</p> : null}
           </div>
         </div>
 
