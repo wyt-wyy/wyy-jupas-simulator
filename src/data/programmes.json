@@ -1,0 +1,1040 @@
+{
+  "meta": {
+    "title": "WYY JUPAS Starter Dataset",
+    "version": "1.0.0",
+    "updated": "2026-05-03",
+    "disclaimer": "SAMPLE / PLACEHOLDER DATA for teaching use at TWGHs Mrs. Wu York Yu Memorial College. Replace median/LQ/UQ, intake, and offer figures with official JUPAS / university publications before counselling. Historical scores are reference only — interviews, banding, and competition affect offers."
+  },
+  "programmes": [
+    {
+      "id": "js4001",
+      "jupasCode": "JS4001",
+      "name": "International Business and Global Management",
+      "nameZh": "國際商業及全球管理",
+      "university": "The University of Hong Kong",
+      "universityShort": "HKU",
+      "faculty": "Business & Economics",
+      "discipline": "Business",
+      "intro": "A selective business programme with strong international exposure and language expectations.",
+      "highlights": ["Global immersion options", "English-medium", "Competitive admissions"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "4" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [],
+        "electivesMin": 2,
+        "notes": "PLACEHOLDER: confirm official subject floors each cycle."
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7, 5*=6, 5=5, 4=4, 3=3, 2=2, 1=1",
+        "multipliers": {
+          "English Language": 2,
+          "Mathematics": 1.5,
+          "Economics": 1.5
+        },
+        "preferredSubjects": ["English Language", "Mathematics", "Economics"],
+        "bonusNote": "No fixed bonus in this starter record."
+      },
+      "admissions": [
+        { "year": 2024, "median": 32.5, "lq": 30.0, "uq": 35.0, "intake": 80, "offers": 95 },
+        { "year": 2025, "median": 33.0, "lq": 30.5, "uq": 35.5, "intake": 82, "offers": 98 },
+        { "year": 2026, "median": 33.5, "lq": 31.0, "uq": 36.0, "intake": 85, "offers": 100 }
+      ],
+      "links": {
+        "programme": "https://www.hku.hk/",
+        "universityAdmissions": "https://admissions.hku.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats — replace with official HKU/JUPAS figures."
+    },
+    {
+      "id": "js4202",
+      "jupasCode": "JS4202",
+      "name": "Bachelor of Engineering",
+      "nameZh": "工學學士",
+      "university": "The University of Hong Kong",
+      "universityShort": "HKU",
+      "faculty": "Engineering",
+      "discipline": "Engineering",
+      "intro": "Broad-based engineering entry with pathways into major disciplines after Year 1.",
+      "highlights": ["Common first year", "Strong research culture", "M2 preferred"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "4" }
+        ],
+        "specific": [
+          {
+            "subject": "Mathematics Extended Module 2 (M2)",
+            "minGrade": "3",
+            "alternatives": ["Mathematics Extended Module 1 (M1)", "Physics", "Chemistry"],
+            "label": "M1 / M2 / Physics / Chemistry"
+          }
+        ],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Mathematics": 2,
+          "Mathematics Extended Module 2 (M2)": 2,
+          "Mathematics Extended Module 1 (M1)": 1.5,
+          "Physics": 1.5,
+          "Chemistry": 1.5
+        },
+        "preferredSubjects": ["Mathematics", "Mathematics Extended Module 2 (M2)", "Physics"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 28.0, "lq": 25.5, "uq": 31.0, "intake": 420, "offers": 520 },
+        { "year": 2025, "median": 28.5, "lq": 26.0, "uq": 31.5, "intake": 430, "offers": 540 },
+        { "year": 2026, "median": 29.0, "lq": 26.5, "uq": 32.0, "intake": 440, "offers": 550 }
+      ],
+      "links": {
+        "programme": "https://engg.hku.hk/",
+        "universityAdmissions": "https://admissions.hku.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js4401",
+      "jupasCode": "JS4401",
+      "name": "Bachelor of Arts",
+      "nameZh": "文學士",
+      "university": "The University of Hong Kong",
+      "universityShort": "HKU",
+      "faculty": "Arts",
+      "discipline": "Arts & Humanities",
+      "intro": "Flexible arts degree covering languages, history, culture, and interdisciplinary options.",
+      "highlights": ["Wide major choice", "Language pathways", "Exchange opportunities"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "2" }
+        ],
+        "specific": [],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Chinese Language": 1.5,
+          "English Language": 1.5,
+          "Chinese History": 1.5,
+          "History": 1.5,
+          "Chinese Literature": 1.5
+        },
+        "preferredSubjects": ["Chinese Language", "English Language"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 24.0, "lq": 22.0, "uq": 27.0, "intake": 300, "offers": 380 },
+        { "year": 2025, "median": 24.5, "lq": 22.5, "uq": 27.5, "intake": 300, "offers": 390 },
+        { "year": 2026, "median": null, "lq": null, "uq": null, "intake": null, "offers": null }
+      ],
+      "links": {
+        "programme": "https://arts.hku.hk/",
+        "universityAdmissions": "https://admissions.hku.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "2026 metrics intentionally N/A to demo missing-year handling."
+    },
+    {
+      "id": "js4501",
+      "jupasCode": "JS4501",
+      "name": "Medicine (MBBS)",
+      "nameZh": "內外全科醫學士",
+      "university": "The Chinese University of Hong Kong",
+      "universityShort": "CUHK",
+      "faculty": "Medicine",
+      "discipline": "Medicine & Health",
+      "intro": "Highly selective medical degree with interview and very competitive score bands.",
+      "highlights": ["Clinical training", "Interview required", "Top DSE cohort"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "4" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [
+          { "subject": "Biology", "minGrade": "3" },
+          { "subject": "Chemistry", "minGrade": "3" }
+        ],
+        "electivesMin": 2,
+        "notes": "Interview / non-academic assessment not modelled here."
+      },
+      "weighting": {
+        "mode": "best6",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Biology": 1.5,
+          "Chemistry": 1.5,
+          "English Language": 1.2
+        },
+        "preferredSubjects": ["Biology", "Chemistry", "English Language"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 42.0, "lq": 40.0, "uq": 44.0, "intake": 250, "offers": 280 },
+        { "year": 2025, "median": 42.5, "lq": 40.5, "uq": 44.5, "intake": 255, "offers": 285 },
+        { "year": 2026, "median": 43.0, "lq": 41.0, "uq": 45.0, "intake": 255, "offers": 290 }
+      ],
+      "links": {
+        "programme": "https://www.med.cuhk.edu.hk/",
+        "universityAdmissions": "https://admission.cuhk.edu.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER — medical offers heavily interview-driven."
+    },
+    {
+      "id": "js4201",
+      "jupasCode": "JS4201",
+      "name": "Quantitative Finance",
+      "nameZh": "計量金融學",
+      "university": "The Chinese University of Hong Kong",
+      "universityShort": "CUHK",
+      "faculty": "Business Administration",
+      "discipline": "Business",
+      "intro": "Finance programme emphasising quantitative methods, mathematics, and analytics.",
+      "highlights": ["Quant focus", "M1/M2 valued", "Industry pathways"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "4" }
+        ],
+        "specific": [
+          {
+            "subject": "Mathematics Extended Module 2 (M2)",
+            "minGrade": "3",
+            "alternatives": ["Mathematics Extended Module 1 (M1)"],
+            "label": "M1 or M2"
+          }
+        ],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Mathematics": 2,
+          "Mathematics Extended Module 2 (M2)": 2,
+          "Mathematics Extended Module 1 (M1)": 1.5,
+          "Economics": 1.5
+        },
+        "preferredSubjects": ["Mathematics", "Mathematics Extended Module 2 (M2)"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 34.0, "lq": 31.5, "uq": 37.0, "intake": 60, "offers": 75 },
+        { "year": 2025, "median": 34.5, "lq": 32.0, "uq": 37.5, "intake": 60, "offers": 78 },
+        { "year": 2026, "median": 35.0, "lq": 32.5, "uq": 38.0, "intake": 62, "offers": 80 }
+      ],
+      "links": {
+        "programme": "https://www.bschool.cuhk.edu.hk/",
+        "universityAdmissions": "https://admission.cuhk.edu.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js4008",
+      "jupasCode": "JS4008",
+      "name": "Global China Studies",
+      "nameZh": "環球中國研究",
+      "university": "The Chinese University of Hong Kong",
+      "universityShort": "CUHK",
+      "faculty": "Arts / Social Science",
+      "discipline": "Social Sciences",
+      "intro": "Interdisciplinary China-focused programme spanning culture, society, and policy.",
+      "highlights": ["Bilingual pathways", "Internship options", "Cross-faculty"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "2" }
+        ],
+        "specific": [],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Chinese Language": 1.5,
+          "English Language": 1.5,
+          "Chinese History": 1.5,
+          "History": 1.5,
+          "Geography": 1.2
+        },
+        "preferredSubjects": ["Chinese Language", "English Language", "Chinese History"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 25.0, "lq": 23.0, "uq": 28.0, "intake": 50, "offers": 70 },
+        { "year": 2025, "median": 25.5, "lq": 23.5, "uq": 28.5, "intake": 50, "offers": 72 },
+        { "year": 2026, "median": 26.0, "lq": 24.0, "uq": 29.0, "intake": 52, "offers": 75 }
+      ],
+      "links": {
+        "programme": "https://www.cuhk.edu.hk/",
+        "universityAdmissions": "https://admission.cuhk.edu.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js5101",
+      "jupasCode": "JS5101",
+      "name": "Science (Group A)",
+      "nameZh": "理學（組別A）",
+      "university": "The Hong Kong University of Science and Technology",
+      "universityShort": "HKUST",
+      "faculty": "Science",
+      "discipline": "Science",
+      "intro": "Science school entry emphasising mathematics and physical sciences.",
+      "highlights": ["Major declaration later", "Research opportunities", "M2 preferred"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [
+          {
+            "subject": "Physics",
+            "minGrade": "3",
+            "alternatives": ["Chemistry", "Biology"],
+            "label": "Physics / Chemistry / Biology"
+          }
+        ],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Mathematics": 2,
+          "Mathematics Extended Module 2 (M2)": 1.5,
+          "Physics": 1.5,
+          "Chemistry": 1.5
+        },
+        "preferredSubjects": ["Mathematics", "Physics", "Chemistry"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 30.0, "lq": 27.5, "uq": 33.0, "intake": 280, "offers": 350 },
+        { "year": 2025, "median": 30.5, "lq": 28.0, "uq": 33.5, "intake": 285, "offers": 360 },
+        { "year": 2026, "median": 31.0, "lq": 28.5, "uq": 34.0, "intake": 290, "offers": 365 }
+      ],
+      "links": {
+        "programme": "https://science.hkust.edu.hk/",
+        "universityAdmissions": "https://join.hkust.edu.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js5200",
+      "jupasCode": "JS5200",
+      "name": "Engineering",
+      "nameZh": "工程學",
+      "university": "The Hong Kong University of Science and Technology",
+      "universityShort": "HKUST",
+      "faculty": "Engineering",
+      "discipline": "Engineering",
+      "intro": "School-based engineering admission with later major allocation.",
+      "highlights": ["School-based entry", "Strong industry links", "STEM weighting"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [
+          {
+            "subject": "Mathematics Extended Module 2 (M2)",
+            "minGrade": "3",
+            "alternatives": ["Physics", "Chemistry", "Mathematics Extended Module 1 (M1)"],
+            "label": "M1 / M2 / Physics / Chemistry"
+          }
+        ],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Mathematics": 2,
+          "Mathematics Extended Module 2 (M2)": 2,
+          "Physics": 1.5,
+          "Chemistry": 1.5
+        },
+        "preferredSubjects": ["Mathematics", "Mathematics Extended Module 2 (M2)", "Physics"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 31.0, "lq": 28.0, "uq": 34.5, "intake": 700, "offers": 900 },
+        { "year": 2025, "median": 31.5, "lq": 28.5, "uq": 35.0, "intake": 720, "offers": 920 },
+        { "year": 2026, "median": 32.0, "lq": 29.0, "uq": 35.5, "intake": 730, "offers": 940 }
+      ],
+      "links": {
+        "programme": "https://seng.hkust.edu.hk/",
+        "universityAdmissions": "https://join.hkust.edu.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js5300",
+      "jupasCode": "JS5300",
+      "name": "Business and Management",
+      "nameZh": "工商管理",
+      "university": "The Hong Kong University of Science and Technology",
+      "universityShort": "HKUST",
+      "faculty": "Business & Management",
+      "discipline": "Business",
+      "intro": "School-based business admission leading to majors such as finance, marketing, and IS.",
+      "highlights": ["School-based", "Global ranking", "English emphasis"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "4" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "English Language": 2,
+          "Mathematics": 1.5,
+          "Economics": 1.5,
+          "BAFS": 1.2
+        },
+        "preferredSubjects": ["English Language", "Mathematics", "Economics"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 33.0, "lq": 30.5, "uq": 36.0, "intake": 650, "offers": 800 },
+        { "year": 2025, "median": 33.5, "lq": 31.0, "uq": 36.5, "intake": 660, "offers": 820 },
+        { "year": 2026, "median": 34.0, "lq": 31.5, "uq": 37.0, "intake": 670, "offers": 830 }
+      ],
+      "links": {
+        "programme": "https://bm.hkust.edu.hk/",
+        "universityAdmissions": "https://join.hkust.edu.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js3005",
+      "jupasCode": "JS3005",
+      "name": "Nursing",
+      "nameZh": "護理學",
+      "university": "The Hong Kong Polytechnic University",
+      "universityShort": "PolyU",
+      "faculty": "Health & Social Sciences",
+      "discipline": "Medicine & Health",
+      "intro": "Professional nursing degree with clinical practicum and strong local demand.",
+      "highlights": ["Clinical placements", "Professional registration pathway", "Interview may apply"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "2" }
+        ],
+        "specific": [
+          {
+            "subject": "Biology",
+            "minGrade": "3",
+            "alternatives": ["Chemistry", "Physics"],
+            "label": "Biology / Chemistry / Physics"
+          }
+        ],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Biology": 1.5,
+          "Chinese Language": 1.2,
+          "English Language": 1.2
+        },
+        "preferredSubjects": ["Biology", "English Language"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 27.0, "lq": 25.0, "uq": 30.0, "intake": 180, "offers": 220 },
+        { "year": 2025, "median": 27.5, "lq": 25.5, "uq": 30.5, "intake": 185, "offers": 230 },
+        { "year": 2026, "median": 28.0, "lq": 26.0, "uq": 31.0, "intake": 190, "offers": 235 }
+      ],
+      "links": {
+        "programme": "https://www.polyu.edu.hk/",
+        "universityAdmissions": "https://www.polyu.edu.hk/study/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js3100",
+      "jupasCode": "JS3100",
+      "name": "Computing",
+      "nameZh": "電子計算",
+      "university": "The Hong Kong Polytechnic University",
+      "universityShort": "PolyU",
+      "faculty": "Engineering",
+      "discipline": "Computing & IT",
+      "intro": "Computing degree covering software, systems, and applied information technology.",
+      "highlights": ["ICT / M2 valued", "Industry projects", "STEM weighting"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [
+          {
+            "subject": "ICT",
+            "minGrade": "3",
+            "alternatives": ["Physics", "Mathematics Extended Module 2 (M2)", "Mathematics Extended Module 1 (M1)"],
+            "label": "ICT / Physics / M1 / M2"
+          }
+        ],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Mathematics": 2,
+          "ICT": 1.5,
+          "Mathematics Extended Module 2 (M2)": 1.5,
+          "Physics": 1.5
+        },
+        "preferredSubjects": ["Mathematics", "ICT"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 26.5, "lq": 24.0, "uq": 29.5, "intake": 150, "offers": 200 },
+        { "year": 2025, "median": 27.0, "lq": 24.5, "uq": 30.0, "intake": 155, "offers": 210 },
+        { "year": 2026, "median": 27.5, "lq": 25.0, "uq": 30.5, "intake": 160, "offers": 215 }
+      ],
+      "links": {
+        "programme": "https://www.comp.polyu.edu.hk/",
+        "universityAdmissions": "https://www.polyu.edu.hk/study/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js3200",
+      "jupasCode": "JS3200",
+      "name": "Design",
+      "nameZh": "設計學",
+      "university": "The Hong Kong Polytechnic University",
+      "universityShort": "PolyU",
+      "faculty": "Design",
+      "discipline": "Design & Creative",
+      "intro": "Studio-based design education with portfolio/interview expectations beyond scores.",
+      "highlights": ["Portfolio important", "Studio culture", "Score is only one factor"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "2" }
+        ],
+        "specific": [],
+        "electivesMin": 2,
+        "notes": "Portfolio / interview not modelled — score tiers are indicative only."
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Visual Arts": 2,
+          "English Language": 1.2,
+          "Chinese Language": 1.2
+        },
+        "preferredSubjects": ["Visual Arts", "English Language"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 23.0, "lq": 21.0, "uq": 26.0, "intake": 120, "offers": 160 },
+        { "year": 2025, "median": 23.5, "lq": 21.5, "uq": 26.5, "intake": 120, "offers": 165 },
+        { "year": 2026, "median": 24.0, "lq": 22.0, "uq": 27.0, "intake": 125, "offers": 170 }
+      ],
+      "links": {
+        "programme": "https://www.sd.polyu.edu.hk/",
+        "universityAdmissions": "https://www.polyu.edu.hk/study/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER — portfolio weight not encoded."
+    },
+    {
+      "id": "js1001",
+      "jupasCode": "JS1001",
+      "name": "Bachelor of Business Administration",
+      "nameZh": "工商管理學士",
+      "university": "City University of Hong Kong",
+      "universityShort": "CityU",
+      "faculty": "Business",
+      "discipline": "Business",
+      "intro": "College-based BBA with majors across accountancy, management, marketing, and more.",
+      "highlights": ["College-based entry", "Internship culture", "English weighting"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "English Language": 1.5,
+          "Mathematics": 1.5,
+          "Economics": 1.5,
+          "BAFS": 1.5
+        },
+        "preferredSubjects": ["English Language", "Mathematics", "Economics", "BAFS"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 25.0, "lq": 23.0, "uq": 28.0, "intake": 500, "offers": 650 },
+        { "year": 2025, "median": 25.5, "lq": 23.5, "uq": 28.5, "intake": 510, "offers": 660 },
+        { "year": 2026, "median": 26.0, "lq": 24.0, "uq": 29.0, "intake": 520, "offers": 670 }
+      ],
+      "links": {
+        "programme": "https://www.cb.cityu.edu.hk/",
+        "universityAdmissions": "https://www.cityu.edu.hk/admo/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js1201",
+      "jupasCode": "JS1201",
+      "name": "Computer Science",
+      "nameZh": "電腦科學",
+      "university": "City University of Hong Kong",
+      "universityShort": "CityU",
+      "faculty": "Science",
+      "discipline": "Computing & IT",
+      "intro": "Computer science programme covering algorithms, software, and intelligent systems.",
+      "highlights": ["Strong ICT pathway", "M2 preferred", "Research labs"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [
+          {
+            "subject": "Mathematics Extended Module 2 (M2)",
+            "minGrade": "2",
+            "alternatives": ["ICT", "Physics", "Mathematics Extended Module 1 (M1)"],
+            "label": "M1 / M2 / ICT / Physics"
+          }
+        ],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Mathematics": 2,
+          "ICT": 1.5,
+          "Mathematics Extended Module 2 (M2)": 1.5,
+          "Physics": 1.5
+        },
+        "preferredSubjects": ["Mathematics", "ICT", "Mathematics Extended Module 2 (M2)"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 28.0, "lq": 25.5, "uq": 31.0, "intake": 140, "offers": 180 },
+        { "year": 2025, "median": 28.5, "lq": 26.0, "uq": 31.5, "intake": 145, "offers": 185 },
+        { "year": 2026, "median": 29.0, "lq": 26.5, "uq": 32.0, "intake": 150, "offers": 190 }
+      ],
+      "links": {
+        "programme": "https://www.cs.cityu.edu.hk/",
+        "universityAdmissions": "https://www.cityu.edu.hk/admo/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js2101",
+      "jupasCode": "JS2101",
+      "name": "Chinese Medicine and Biomedical Science",
+      "nameZh": "中醫學及生物醫學",
+      "university": "Hong Kong Baptist University",
+      "universityShort": "HKBU",
+      "faculty": "Chinese Medicine",
+      "discipline": "Medicine & Health",
+      "intro": "Combined Chinese medicine and biomedical science training with clinical components.",
+      "highlights": ["Dual focus", "Science electives matter", "Interview possible"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "2" }
+        ],
+        "specific": [
+          { "subject": "Biology", "minGrade": "3" },
+          { "subject": "Chemistry", "minGrade": "3" }
+        ],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Biology": 1.5,
+          "Chemistry": 1.5,
+          "Chinese Language": 1.2
+        },
+        "preferredSubjects": ["Biology", "Chemistry", "Chinese Language"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 29.0, "lq": 27.0, "uq": 32.0, "intake": 40, "offers": 55 },
+        { "year": 2025, "median": 29.5, "lq": 27.5, "uq": 32.5, "intake": 40, "offers": 58 },
+        { "year": 2026, "median": 30.0, "lq": 28.0, "uq": 33.0, "intake": 42, "offers": 60 }
+      ],
+      "links": {
+        "programme": "https://scm.hkbu.edu.hk/",
+        "universityAdmissions": "https://admissions.hkbu.edu.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js2110",
+      "jupasCode": "JS2110",
+      "name": "Bachelor of Arts (Hons) in Humanities",
+      "nameZh": "人文學文學士",
+      "university": "Hong Kong Baptist University",
+      "universityShort": "HKBU",
+      "faculty": "Arts",
+      "discipline": "Arts & Humanities",
+      "intro": "Broad humanities programme spanning culture, language, and critical studies.",
+      "highlights": ["Flexible majors", "Language strengths", "Arts electives valued"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "2" }
+        ],
+        "specific": [],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Chinese Language": 1.5,
+          "English Language": 1.5,
+          "History": 1.5,
+          "Chinese History": 1.5
+        },
+        "preferredSubjects": ["Chinese Language", "English Language"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 21.5, "lq": 20.0, "uq": 24.0, "intake": 90, "offers": 130 },
+        { "year": 2025, "median": 22.0, "lq": 20.5, "uq": 24.5, "intake": 90, "offers": 135 },
+        { "year": 2026, "median": 22.5, "lq": 21.0, "uq": 25.0, "intake": 95, "offers": 140 }
+      ],
+      "links": {
+        "programme": "https://buar.hkbu.edu.hk/",
+        "universityAdmissions": "https://admissions.hkbu.edu.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js7101",
+      "jupasCode": "JS7101",
+      "name": "Social Sciences",
+      "nameZh": "社會科學",
+      "university": "Lingnan University",
+      "universityShort": "Lingnan",
+      "faculty": "Social Sciences",
+      "discipline": "Social Sciences",
+      "intro": "Liberal-arts oriented social sciences with small-class teaching.",
+      "highlights": ["Liberal arts ethos", "Small classes", "Service-learning"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "2" }
+        ],
+        "specific": [],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "English Language": 1.5,
+          "Chinese Language": 1.25,
+          "Economics": 1.25,
+          "Geography": 1.25,
+          "History": 1.25
+        },
+        "preferredSubjects": ["English Language", "Chinese Language"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 20.5, "lq": 19.0, "uq": 23.0, "intake": 200, "offers": 280 },
+        { "year": 2025, "median": 21.0, "lq": 19.5, "uq": 23.5, "intake": 200, "offers": 285 },
+        { "year": 2026, "median": 21.5, "lq": 20.0, "uq": 24.0, "intake": 205, "offers": 290 }
+      ],
+      "links": {
+        "programme": "https://www.ln.edu.hk/",
+        "universityAdmissions": "https://www.ln.edu.hk/admissions/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js7200",
+      "jupasCode": "JS7200",
+      "name": "Business Administration",
+      "nameZh": "工商管理",
+      "university": "Lingnan University",
+      "universityShort": "Lingnan",
+      "faculty": "Business",
+      "discipline": "Business",
+      "intro": "Business education in a liberal-arts setting with close faculty mentoring.",
+      "highlights": ["Mentoring culture", "Internship support", "English emphasis"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "2" }
+        ],
+        "specific": [],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "English Language": 1.5,
+          "Mathematics": 1.5,
+          "Economics": 1.5,
+          "BAFS": 1.5
+        },
+        "preferredSubjects": ["English Language", "Mathematics", "Economics"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 21.0, "lq": 19.5, "uq": 23.5, "intake": 180, "offers": 250 },
+        { "year": 2025, "median": 21.5, "lq": 20.0, "uq": 24.0, "intake": 185, "offers": 255 },
+        { "year": 2026, "median": 22.0, "lq": 20.5, "uq": 24.5, "intake": 190, "offers": 260 }
+      ],
+      "links": {
+        "programme": "https://www.ln.edu.hk/",
+        "universityAdmissions": "https://www.ln.edu.hk/admissions/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js8001",
+      "jupasCode": "JS8001",
+      "name": "Bachelor of Education (Chinese Language)",
+      "nameZh": "教育學士（中國語文教育）",
+      "university": "The Education University of Hong Kong",
+      "universityShort": "EdUHK",
+      "faculty": "Education",
+      "discipline": "Education",
+      "intro": "Teacher education programme preparing Chinese language educators for Hong Kong schools.",
+      "highlights": ["Teaching practicum", "Chinese language focus", "Professional pathway"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "2" }
+        ],
+        "specific": [
+          {
+            "subject": "Chinese Literature",
+            "minGrade": "3",
+            "alternatives": ["Chinese History"],
+            "label": "Chinese Literature / Chinese History"
+          }
+        ],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Chinese Language": 2,
+          "Chinese Literature": 1.5,
+          "Chinese History": 1.5
+        },
+        "preferredSubjects": ["Chinese Language", "Chinese Literature", "Chinese History"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 23.0, "lq": 21.5, "uq": 26.0, "intake": 70, "offers": 100 },
+        { "year": 2025, "median": 23.5, "lq": 22.0, "uq": 26.5, "intake": 70, "offers": 105 },
+        { "year": 2026, "median": 24.0, "lq": 22.5, "uq": 27.0, "intake": 72, "offers": 108 }
+      ],
+      "links": {
+        "programme": "https://www.eduhk.hk/",
+        "universityAdmissions": "https://www.apply.eduhk.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js8100",
+      "jupasCode": "JS8100",
+      "name": "Bachelor of Education (Primary)",
+      "nameZh": "教育學士（小學）",
+      "university": "The Education University of Hong Kong",
+      "universityShort": "EdUHK",
+      "faculty": "Education",
+      "discipline": "Education",
+      "intro": "Primary teacher education with subject specialism and school-based practicum.",
+      "highlights": ["Primary focus", "Practicum-rich", "Balanced subject profile"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Chinese Language": 1.5,
+          "English Language": 1.5,
+          "Mathematics": 1.5
+        },
+        "preferredSubjects": ["Chinese Language", "English Language", "Mathematics"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 24.0, "lq": 22.0, "uq": 27.0, "intake": 150, "offers": 200 },
+        { "year": 2025, "median": 24.5, "lq": 22.5, "uq": 27.5, "intake": 155, "offers": 210 },
+        { "year": 2026, "median": 25.0, "lq": 23.0, "uq": 28.0, "intake": 160, "offers": 215 }
+      ],
+      "links": {
+        "programme": "https://www.eduhk.hk/",
+        "universityAdmissions": "https://www.apply.eduhk.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    },
+    {
+      "id": "js1051",
+      "jupasCode": "JS1051",
+      "name": "Architecture",
+      "nameZh": "建築學",
+      "university": "City University of Hong Kong",
+      "universityShort": "CityU",
+      "faculty": "Architecture",
+      "discipline": "Design & Creative",
+      "intro": "Architecture programme combining design studio with technical and contextual studies.",
+      "highlights": ["Studio culture", "Portfolio may apply", "Visual Arts helpful"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "3" },
+          { "subject": "English Language", "minGrade": "3" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [],
+        "electivesMin": 2,
+        "notes": "Portfolio / interview components not scored in this simulator."
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "Visual Arts": 1.5,
+          "Mathematics": 1.5,
+          "English Language": 1.25,
+          "Physics": 1.25
+        },
+        "preferredSubjects": ["Visual Arts", "Mathematics", "English Language"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 26.0, "lq": 24.0, "uq": 29.0, "intake": 45, "offers": 70 },
+        { "year": 2025, "median": 26.5, "lq": 24.5, "uq": 29.5, "intake": 45, "offers": 72 },
+        { "year": 2026, "median": null, "lq": 25.0, "uq": null, "intake": 48, "offers": null }
+      ],
+      "links": {
+        "programme": "https://www.cityu.edu.hk/",
+        "universityAdmissions": "https://www.cityu.edu.hk/admo/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "2026 median/UQ N/A on purpose for demo."
+    },
+    {
+      "id": "js4006",
+      "jupasCode": "JS4006",
+      "name": "Laws",
+      "nameZh": "法學",
+      "university": "The University of Hong Kong",
+      "universityShort": "HKU",
+      "faculty": "Law",
+      "discipline": "Law",
+      "intro": "Prestigious LLB pathway with high English expectations and competitive score bands.",
+      "highlights": ["English critical", "Interview possible", "Very selective"],
+      "requirements": {
+        "csdRequired": true,
+        "core": [
+          { "subject": "Chinese Language", "minGrade": "4" },
+          { "subject": "English Language", "minGrade": "5" },
+          { "subject": "Mathematics", "minGrade": "3" }
+        ],
+        "specific": [],
+        "electivesMin": 2
+      },
+      "weighting": {
+        "mode": "best5",
+        "scaleNote": "Standard DSE: 5**=7 … 1=1",
+        "multipliers": {
+          "English Language": 2,
+          "Chinese Language": 1.5
+        },
+        "preferredSubjects": ["English Language", "Chinese Language"]
+      },
+      "admissions": [
+        { "year": 2024, "median": 38.0, "lq": 36.0, "uq": 41.0, "intake": 100, "offers": 130 },
+        { "year": 2025, "median": 38.5, "lq": 36.5, "uq": 41.5, "intake": 100, "offers": 135 },
+        { "year": 2026, "median": 39.0, "lq": 37.0, "uq": 42.0, "intake": 105, "offers": 140 }
+      ],
+      "links": {
+        "programme": "https://www.law.hku.hk/",
+        "universityAdmissions": "https://admissions.hku.hk/",
+        "jupas": "https://www.jupas.edu.hk/"
+      },
+      "dataNote": "PLACEHOLDER stats."
+    }
+  ]
+}

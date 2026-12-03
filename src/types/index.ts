@@ -1,0 +1,121 @@
+export type GradeLabel = 'U' | '1' | '2' | '3' | '4' | '5' | '5*' | '5**'
+export type CsdStatus = 'Attained' | 'Not Attained'
+
+export type ChanceTier =
+  | 'higher'
+  | 'moderate'
+  | 'less'
+  | 'cannot'
+
+export const TIER_LABELS: Record<ChanceTier, string> = {
+  higher: 'Higher Chances',
+  moderate: 'Moderate Chances',
+  less: 'Less Chances',
+  cannot: 'Cannot Enter',
+}
+
+export const TIER_HINTS: Record<ChanceTier, string> = {
+  higher: 'Safe / above median',
+  moderate: 'Around median / LQ–median',
+  less: 'Below LQ / tight',
+  cannot: 'Fails entry requirements',
+}
+
+export interface SubjectGrade {
+  subject: string
+  grade: GradeLabel | CsdStatus | ''
+  isCore?: boolean
+  isCsd?: boolean
+}
+
+export interface StudentProfile {
+  subjects: SubjectGrade[]
+}
+
+export interface SubjectRequirement {
+  subject: string
+  minGrade: GradeLabel | 'Attained'
+  /** Alternative subjects that can satisfy this slot (e.g. M1|M2) */
+  alternatives?: string[]
+  label?: string
+}
+
+export interface WeightingRule {
+  mode: 'best5' | 'best6' | 'custom'
+  /** Human-readable scale note, e.g. "5**=7 … 1=1" */
+  scaleNote: string
+  /** Optional custom grade→point map; defaults to standard DSE 5**=7 */
+  customScale?: Partial<Record<GradeLabel, number>>
+  /** Subject multipliers keyed by subject name */
+  multipliers: Record<string, number>
+  /** Prefer these subjects when selecting Best N */
+  preferredSubjects?: string[]
+  bonusNote?: string
+  fixedBonus?: number
+}
+
+export interface YearStats {
+  year: number
+  median: number | null
+  lq: number | null
+  uq: number | null
+  intake: number | null
+  offers: number | null
+}
+
+export interface Programme {
+  id: string
+  jupasCode: string
+  name: string
+  nameZh?: string
+  university: string
+  universityShort: string
+  faculty: string
+  discipline: string
+  intro: string
+  highlights: string[]
+  requirements: {
+    csdRequired: boolean
+    core: SubjectRequirement[]
+    specific: SubjectRequirement[]
+    electivesMin: number
+    notes?: string
+  }
+  weighting: WeightingRule
+  admissions: YearStats[]
+  links: {
+    programme?: string
+    universityAdmissions?: string
+    jupas?: string
+  }
+  /** Placeholder flag — replace with official school/JUPAS figures */
+  dataNote?: string
+}
+
+export interface RequirementCheck {
+  ok: boolean
+  label: string
+  detail: string
+}
+
+export interface ProgrammeEvaluation {
+  programme: Programme
+  meetsRequirements: boolean
+  requirementChecks: RequirementCheck[]
+  weightedScore: number | null
+  tier: ChanceTier
+  explanation: string
+  referenceYear: number | null
+  referenceMedian: number | null
+  referenceLq: number | null
+}
+
+export interface ProgrammeDataset {
+  meta: {
+    title: string
+    version: string
+    updated: string
+    disclaimer: string
+  }
+  programmes: Programme[]
+}
